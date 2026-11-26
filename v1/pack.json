@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 4,
+  "schemaVersion": 5,
   "words": [
     {
       "id": "sun",
@@ -1019,6 +1019,26 @@
         {
           "wordId": "flower",
           "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "tree",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "seed",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1076,6 +1096,22 @@
         },
         {
           "wordId": "butter",
+          "count": 1
+        },
+        {
+          "wordId": "grass",
+          "count": 1
+        },
+        {
+          "wordId": "flower",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "moss",
           "count": 1
         }
       ],
@@ -1149,6 +1185,22 @@
         },
         {
           "wordId": "fly",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "moss",
+          "count": 1
+        },
+        {
+          "wordId": "tree",
           "count": 1
         }
       ],
@@ -1262,6 +1314,14 @@
         {
           "wordId": "rock",
           "count": 1
+        },
+        {
+          "wordId": "tree",
+          "count": 1
+        },
+        {
+          "wordId": "bush",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1362,6 +1422,14 @@
         },
         {
           "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "wood",
+          "count": 1
+        },
+        {
+          "wordId": "camp",
           "count": 1
         }
       ],
@@ -1928,6 +1996,14 @@
         {
           "wordId": "sky",
           "count": 1
+        },
+        {
+          "wordId": "cloud",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
         }
       ],
       "recipes": [
@@ -2010,6 +2086,10 @@
         },
         {
           "wordId": "gale",
+          "count": 1
+        },
+        {
+          "wordId": "cloud",
           "count": 1
         }
       ],
@@ -2903,6 +2983,14 @@
         {
           "wordId": "bowl",
           "count": 1
+        },
+        {
+          "wordId": "cup",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
         }
       ],
       "recipes": [
@@ -3456,6 +3544,14 @@
         },
         {
           "wordId": "signal",
+          "count": 1
+        },
+        {
+          "wordId": "star",
+          "count": 1
+        },
+        {
+          "wordId": "shine",
           "count": 1
         }
       ],
