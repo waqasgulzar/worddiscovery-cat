@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "words": [
     {
       "id": "sun",
@@ -726,6 +726,246 @@
       "text": "Android",
       "category": "object",
       "definition": "A robot with a human appearance."
+    },
+    {
+      "id": "rock",
+      "text": "Rock",
+      "category": "nature",
+      "definition": "Solid mineral material forming part of the surface of the earth."
+    },
+    {
+      "id": "leaf",
+      "text": "Leaf",
+      "category": "nature",
+      "definition": "A flattened green outgrowth from the stem of a vascular plant."
+    },
+    {
+      "id": "grass",
+      "text": "Grass",
+      "category": "nature",
+      "definition": "Vegetation consisting of typically short plants with long narrow leaves."
+    },
+    {
+      "id": "root",
+      "text": "Root",
+      "category": "nature",
+      "definition": "The part of a plant that attaches it to the ground."
+    },
+    {
+      "id": "moss",
+      "text": "Moss",
+      "category": "nature",
+      "definition": "A small flowerless green plant that lacks true roots."
+    },
+    {
+      "id": "bark",
+      "text": "Bark",
+      "category": "nature",
+      "definition": "The tough protective outer sheath of the trunk and branches of a tree."
+    },
+    {
+      "id": "thorn",
+      "text": "Thorn",
+      "category": "nature",
+      "definition": "A stiff, sharp-pointed woody projection on a plant."
+    },
+    {
+      "id": "soil",
+      "text": "Soil",
+      "category": "nature",
+      "definition": "The upper layer of earth in which plants grow."
+    },
+    {
+      "id": "dust",
+      "text": "Dust",
+      "category": "nature",
+      "definition": "Fine, dry powder consisting of tiny particles of earth or waste."
+    },
+    {
+      "id": "bush",
+      "text": "Bush",
+      "category": "nature",
+      "definition": "A shrub or clump of shrubs with stems of moderate height."
+    },
+    {
+      "id": "sky",
+      "text": "Sky",
+      "category": "weather",
+      "definition": "The region of the atmosphere and outer space seen from the earth."
+    },
+    {
+      "id": "fog",
+      "text": "Fog",
+      "category": "weather",
+      "definition": "A thick cloud of tiny water droplets suspended in the atmosphere."
+    },
+    {
+      "id": "breeze",
+      "text": "Breeze",
+      "category": "weather",
+      "definition": "A gentle, light wind."
+    },
+    {
+      "id": "wave",
+      "text": "Wave",
+      "category": "nature",
+      "definition": "A ridge or swell moving along the surface of water."
+    },
+    {
+      "id": "drop",
+      "text": "Drop",
+      "category": "nature",
+      "definition": "A small quantity of liquid that falls or is produced in a spherical shape."
+    },
+    {
+      "id": "mist",
+      "text": "Mist",
+      "category": "weather",
+      "definition": "A cloud of tiny water droplets suspended in the atmosphere producing reduced visibility."
+    },
+    {
+      "id": "tide",
+      "text": "Tide",
+      "category": "nature",
+      "definition": "The alternate rising and falling of the sea."
+    },
+    {
+      "id": "foam",
+      "text": "Foam",
+      "category": "nature",
+      "definition": "A mass of small bubbles formed on or in liquid."
+    },
+    {
+      "id": "drift",
+      "text": "Drift",
+      "category": "weather",
+      "definition": "A continuous slow movement from one place to another."
+    },
+    {
+      "id": "gale",
+      "text": "Gale",
+      "category": "weather",
+      "definition": "A very strong wind."
+    },
+    {
+      "id": "spoon",
+      "text": "Spoon",
+      "category": "object",
+      "definition": "An implement consisting of a small, shallow oval or round bowl on a long handle."
+    },
+    {
+      "id": "fork",
+      "text": "Fork",
+      "category": "object",
+      "definition": "An implement with two or more prongs used for lifting food to the mouth."
+    },
+    {
+      "id": "bowl",
+      "text": "Bowl",
+      "category": "object",
+      "definition": "A round, deep dish or basin used for food or liquid."
+    },
+    {
+      "id": "flame",
+      "text": "Flame",
+      "category": "nature",
+      "definition": "A hot glowing body of ignited gas produced by combustion."
+    },
+    {
+      "id": "oven",
+      "text": "Oven",
+      "category": "object",
+      "definition": "An enclosed compartment used for heating, baking, or drying."
+    },
+    {
+      "id": "hammer",
+      "text": "Hammer",
+      "category": "object",
+      "definition": "A tool with a heavy metal head mounted at right angles to a handle."
+    },
+    {
+      "id": "brick",
+      "text": "Brick",
+      "category": "object",
+      "definition": "A small rectangular block of fired or sun-dried clay used in building."
+    },
+    {
+      "id": "coin",
+      "text": "Coin",
+      "category": "object",
+      "definition": "A flat, typically round piece of metal with an official stamp."
+    },
+    {
+      "id": "helm",
+      "text": "Helm",
+      "category": "object",
+      "definition": "A helmet or protective head covering worn in battle."
+    },
+    {
+      "id": "chain",
+      "text": "Chain",
+      "category": "object",
+      "definition": "A series of connected metal rings or links."
+    },
+    {
+      "id": "spark",
+      "text": "Spark",
+      "category": "nature",
+      "definition": "A small fiery particle thrown off from a fire or electrical discharge."
+    },
+    {
+      "id": "gear",
+      "text": "Gear",
+      "category": "object",
+      "definition": "A toothed wheel that engages with another to transmit motion."
+    },
+    {
+      "id": "signal",
+      "text": "Signal",
+      "category": "general",
+      "definition": "An electrical impulse or radio wave transmitted or received."
+    },
+    {
+      "id": "ray",
+      "text": "Ray",
+      "category": "nature",
+      "definition": "Each of the lines in which light or other radiation streams from a point."
+    },
+    {
+      "id": "orbit",
+      "text": "Orbit",
+      "category": "nature",
+      "definition": "The curved path of a celestial object or spacecraft around a star or planet."
+    },
+    {
+      "id": "circuit",
+      "text": "Circuit",
+      "category": "object",
+      "definition": "A complete and closed path around which a circulating electric current can flow."
+    },
+    {
+      "id": "core",
+      "text": "Core",
+      "category": "object",
+      "definition": "The central or most important part of something."
+    },
+    {
+      "id": "pulse",
+      "text": "Pulse",
+      "category": "general",
+      "definition": "A single vibration or short burst of sound, electric current, or light."
+    },
+    {
+      "id": "screen",
+      "text": "Screen",
+      "category": "object",
+      "definition": "A flat surface on an electronic device on which images or data are displayed."
+    },
+    {
+      "id": "lens",
+      "text": "Lens",
+      "category": "object",
+      "definition": "A piece of glass or other transparent material curved so as to concentrate or disperse light rays."
     }
   ],
   "chapters": [
@@ -1006,6 +1246,22 @@
         {
           "wordId": "flower",
           "count": 1
+        },
+        {
+          "wordId": "soil",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "thorn",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1087,6 +1343,26 @@
         {
           "wordId": "house",
           "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "bark",
+          "count": 1
+        },
+        {
+          "wordId": "bush",
+          "count": 1
+        },
+        {
+          "wordId": "moss",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1144,6 +1420,30 @@
         },
         {
           "wordId": "fly",
+          "count": 1
+        },
+        {
+          "wordId": "wood",
+          "count": 1
+        },
+        {
+          "wordId": "bark",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "soil",
+          "count": 1
+        },
+        {
+          "wordId": "grass",
+          "count": 1
+        },
+        {
+          "wordId": "bush",
           "count": 1
         }
       ],
@@ -1223,6 +1523,30 @@
         },
         {
           "wordId": "house",
+          "count": 1
+        },
+        {
+          "wordId": "soil",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "moss",
+          "count": 1
+        },
+        {
+          "wordId": "bush",
+          "count": 1
+        },
+        {
+          "wordId": "root",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
           "count": 1
         }
       ],
@@ -1307,6 +1631,30 @@
         {
           "wordId": "sun",
           "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "soil",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        },
+        {
+          "wordId": "bark",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "thorn",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1377,6 +1725,34 @@
         },
         {
           "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        },
+        {
+          "wordId": "soil",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "palm",
+          "count": 1
+        },
+        {
+          "wordId": "thorn",
+          "count": 1
+        },
+        {
+          "wordId": "root",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
           "count": 1
         }
       ],
@@ -1449,6 +1825,38 @@
         {
           "wordId": "sand",
           "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "leaf",
+          "count": 1
+        },
+        {
+          "wordId": "grass",
+          "count": 1
+        },
+        {
+          "wordId": "soil",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        },
+        {
+          "wordId": "bark",
+          "count": 1
+        },
+        {
+          "wordId": "root",
+          "count": 1
+        },
+        {
+          "wordId": "bush",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1511,6 +1919,14 @@
         },
         {
           "wordId": "light",
+          "count": 1
+        },
+        {
+          "wordId": "mist",
+          "count": 1
+        },
+        {
+          "wordId": "sky",
           "count": 1
         }
       ],
@@ -1582,6 +1998,18 @@
         },
         {
           "wordId": "man",
+          "count": 1
+        },
+        {
+          "wordId": "fog",
+          "count": 1
+        },
+        {
+          "wordId": "breeze",
+          "count": 1
+        },
+        {
+          "wordId": "gale",
           "count": 1
         }
       ],
@@ -1671,6 +2099,22 @@
         {
           "wordId": "night",
           "count": 1
+        },
+        {
+          "wordId": "sky",
+          "count": 1
+        },
+        {
+          "wordId": "breeze",
+          "count": 1
+        },
+        {
+          "wordId": "fog",
+          "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1740,15 +2184,27 @@
           "count": 1
         },
         {
-          "wordId": "wind",
-          "count": 1
-        },
-        {
-          "wordId": "cloud",
-          "count": 1
-        },
-        {
           "wordId": "bow",
+          "count": 1
+        },
+        {
+          "wordId": "drift",
+          "count": 1
+        },
+        {
+          "wordId": "foam",
+          "count": 1
+        },
+        {
+          "wordId": "tide",
+          "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
+        },
+        {
+          "wordId": "breeze",
           "count": 1
         }
       ],
@@ -1829,6 +2285,26 @@
         {
           "wordId": "fish",
           "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
+        },
+        {
+          "wordId": "tide",
+          "count": 1
+        },
+        {
+          "wordId": "foam",
+          "count": 1
+        },
+        {
+          "wordId": "drop",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1908,6 +2384,30 @@
         {
           "wordId": "fish",
           "count": 1
+        },
+        {
+          "wordId": "mist",
+          "count": 1
+        },
+        {
+          "wordId": "fog",
+          "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
+        },
+        {
+          "wordId": "foam",
+          "count": 1
+        },
+        {
+          "wordId": "tide",
+          "count": 1
+        },
+        {
+          "wordId": "sky",
+          "count": 1
         }
       ],
       "recipes": [
@@ -1982,6 +2482,30 @@
         },
         {
           "wordId": "shell",
+          "count": 1
+        },
+        {
+          "wordId": "drop",
+          "count": 1
+        },
+        {
+          "wordId": "drift",
+          "count": 1
+        },
+        {
+          "wordId": "foam",
+          "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
+        },
+        {
+          "wordId": "sky",
+          "count": 1
+        },
+        {
+          "wordId": "breeze",
           "count": 1
         }
       ],
@@ -2066,6 +2590,34 @@
         {
           "wordId": "ice",
           "count": 1
+        },
+        {
+          "wordId": "fog",
+          "count": 1
+        },
+        {
+          "wordId": "mist",
+          "count": 1
+        },
+        {
+          "wordId": "sky",
+          "count": 1
+        },
+        {
+          "wordId": "gale",
+          "count": 1
+        },
+        {
+          "wordId": "drift",
+          "count": 1
+        },
+        {
+          "wordId": "cloud",
+          "count": 1
+        },
+        {
+          "wordId": "drop",
+          "count": 1
         }
       ],
       "recipes": [
@@ -2136,6 +2688,34 @@
         },
         {
           "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "mist",
+          "count": 1
+        },
+        {
+          "wordId": "drift",
+          "count": 1
+        },
+        {
+          "wordId": "gale",
+          "count": 1
+        },
+        {
+          "wordId": "foam",
+          "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
+        },
+        {
+          "wordId": "sky",
+          "count": 1
+        },
+        {
+          "wordId": "fog",
           "count": 1
         }
       ],
@@ -2208,6 +2788,38 @@
         {
           "wordId": "sun",
           "count": 1
+        },
+        {
+          "wordId": "gale",
+          "count": 1
+        },
+        {
+          "wordId": "drift",
+          "count": 1
+        },
+        {
+          "wordId": "mist",
+          "count": 1
+        },
+        {
+          "wordId": "fog",
+          "count": 1
+        },
+        {
+          "wordId": "sky",
+          "count": 1
+        },
+        {
+          "wordId": "breeze",
+          "count": 1
+        },
+        {
+          "wordId": "foam",
+          "count": 1
+        },
+        {
+          "wordId": "cloud",
+          "count": 1
         }
       ],
       "recipes": [
@@ -2278,6 +2890,18 @@
         },
         {
           "wordId": "egg",
+          "count": 1
+        },
+        {
+          "wordId": "spoon",
+          "count": 1
+        },
+        {
+          "wordId": "fork",
+          "count": 1
+        },
+        {
+          "wordId": "bowl",
           "count": 1
         }
       ],
@@ -2350,6 +2974,26 @@
         {
           "wordId": "berry",
           "count": 1
+        },
+        {
+          "wordId": "cup",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "spoon",
+          "count": 1
+        },
+        {
+          "wordId": "bowl",
+          "count": 1
+        },
+        {
+          "wordId": "fork",
+          "count": 1
         }
       ],
       "recipes": [
@@ -2420,6 +3064,30 @@
         },
         {
           "wordId": "cup",
+          "count": 1
+        },
+        {
+          "wordId": "oven",
+          "count": 1
+        },
+        {
+          "wordId": "flame",
+          "count": 1
+        },
+        {
+          "wordId": "spoon",
+          "count": 1
+        },
+        {
+          "wordId": "fork",
+          "count": 1
+        },
+        {
+          "wordId": "bowl",
+          "count": 1
+        },
+        {
+          "wordId": "cake",
           "count": 1
         }
       ],
@@ -2492,6 +3160,30 @@
         {
           "wordId": "gate",
           "count": 1
+        },
+        {
+          "wordId": "brick",
+          "count": 1
+        },
+        {
+          "wordId": "chain",
+          "count": 1
+        },
+        {
+          "wordId": "coin",
+          "count": 1
+        },
+        {
+          "wordId": "hammer",
+          "count": 1
+        },
+        {
+          "wordId": "helm",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
         }
       ],
       "recipes": [
@@ -2562,6 +3254,34 @@
         },
         {
           "wordId": "ring",
+          "count": 1
+        },
+        {
+          "wordId": "coin",
+          "count": 1
+        },
+        {
+          "wordId": "chain",
+          "count": 1
+        },
+        {
+          "wordId": "brick",
+          "count": 1
+        },
+        {
+          "wordId": "hammer",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "wall",
+          "count": 1
+        },
+        {
+          "wordId": "gate",
           "count": 1
         }
       ],
@@ -2634,6 +3354,38 @@
         {
           "wordId": "shield",
           "count": 1
+        },
+        {
+          "wordId": "helm",
+          "count": 1
+        },
+        {
+          "wordId": "chain",
+          "count": 1
+        },
+        {
+          "wordId": "coin",
+          "count": 1
+        },
+        {
+          "wordId": "brick",
+          "count": 1
+        },
+        {
+          "wordId": "hammer",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "wall",
+          "count": 1
+        },
+        {
+          "wordId": "crown",
+          "count": 1
         }
       ],
       "recipes": [
@@ -2695,7 +3447,15 @@
           "count": 1
         },
         {
-          "wordId": "night",
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "gear",
+          "count": 1
+        },
+        {
+          "wordId": "signal",
           "count": 1
         }
       ],
@@ -2758,6 +3518,26 @@
         },
         {
           "wordId": "light",
+          "count": 1
+        },
+        {
+          "wordId": "ray",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "orbit",
+          "count": 1
+        },
+        {
+          "wordId": "gear",
+          "count": 1
+        },
+        {
+          "wordId": "pulse",
           "count": 1
         }
       ],
@@ -2837,6 +3617,30 @@
         },
         {
           "wordId": "light",
+          "count": 1
+        },
+        {
+          "wordId": "orbit",
+          "count": 1
+        },
+        {
+          "wordId": "signal",
+          "count": 1
+        },
+        {
+          "wordId": "pulse",
+          "count": 1
+        },
+        {
+          "wordId": "core",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "ray",
           "count": 1
         }
       ],
@@ -2921,6 +3725,30 @@
         {
           "wordId": "code",
           "count": 1
+        },
+        {
+          "wordId": "circuit",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "gear",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "pulse",
+          "count": 1
+        },
+        {
+          "wordId": "lens",
+          "count": 1
         }
       ],
       "recipes": [
@@ -2992,6 +3820,34 @@
         {
           "wordId": "crystal",
           "count": 1
+        },
+        {
+          "wordId": "circuit",
+          "count": 1
+        },
+        {
+          "wordId": "signal",
+          "count": 1
+        },
+        {
+          "wordId": "core",
+          "count": 1
+        },
+        {
+          "wordId": "pulse",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "lens",
+          "count": 1
+        },
+        {
+          "wordId": "gear",
+          "count": 1
         }
       ],
       "recipes": [
@@ -3062,6 +3918,42 @@
         },
         {
           "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "signal",
+          "count": 1
+        },
+        {
+          "wordId": "circuit",
+          "count": 1
+        },
+        {
+          "wordId": "core",
+          "count": 1
+        },
+        {
+          "wordId": "pulse",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "lens",
+          "count": 1
+        },
+        {
+          "wordId": "orbit",
+          "count": 1
+        },
+        {
+          "wordId": "ray",
           "count": 1
         }
       ],
