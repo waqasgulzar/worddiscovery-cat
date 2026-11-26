@@ -1,0 +1,1944 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "sun",
+      "text": "Sun",
+      "category": "nature",
+      "definition": "The star at the centre of our solar system and the source of daylight."
+    },
+    {
+      "id": "flower",
+      "text": "Flower",
+      "category": "nature",
+      "definition": "The colourful, often fragrant part of a plant."
+    },
+    {
+      "id": "sunflower",
+      "text": "Sunflower",
+      "category": "nature",
+      "definition": "A tall plant with a large golden flower head that follows the sun."
+    },
+    {
+      "id": "rain",
+      "text": "Rain",
+      "category": "weather",
+      "definition": "Water falling from clouds in drops."
+    },
+    {
+      "id": "bow",
+      "text": "Bow",
+      "category": "object",
+      "definition": "A curved arc or loop, like the shape in a rainbow."
+    },
+    {
+      "id": "rainbow",
+      "text": "Rainbow",
+      "category": "nature",
+      "definition": "An arc of colours that appears when sunlight meets raindrops."
+    },
+    {
+      "id": "butter",
+      "text": "Butter",
+      "category": "food",
+      "definition": "A soft golden spread made by churning cream."
+    },
+    {
+      "id": "fly",
+      "text": "Fly",
+      "category": "animal",
+      "definition": "A small flying insect."
+    },
+    {
+      "id": "butterfly",
+      "text": "Butterfly",
+      "category": "animal",
+      "definition": "An insect with large, colourful wings."
+    },
+    {
+      "id": "water",
+      "text": "Water",
+      "category": "nature",
+      "definition": "The clear liquid that plants, animals and people need to live."
+    },
+    {
+      "id": "seed",
+      "text": "Seed",
+      "category": "nature",
+      "definition": "The small part of a plant that can grow into a new plant."
+    },
+    {
+      "id": "plant",
+      "text": "Plant",
+      "category": "nature",
+      "definition": "A living thing that grows in soil and makes food from sunlight."
+    },
+    {
+      "id": "light",
+      "text": "Light",
+      "category": "object",
+      "definition": "Brightness that lets us see."
+    },
+    {
+      "id": "day",
+      "text": "Day",
+      "category": "time",
+      "definition": "The time between sunrise and sunset."
+    },
+    {
+      "id": "daylight",
+      "text": "Daylight",
+      "category": "time",
+      "definition": "The natural light of the day."
+    },
+    {
+      "id": "night",
+      "text": "Night",
+      "category": "time",
+      "definition": "The dark time between sunset and sunrise."
+    },
+    {
+      "id": "twilight",
+      "text": "Twilight",
+      "category": "time",
+      "definition": "The soft light just after sunset or before sunrise."
+    },
+    {
+      "id": "snow",
+      "text": "Snow",
+      "category": "weather",
+      "definition": "Frozen water that falls as soft white flakes."
+    },
+    {
+      "id": "ball",
+      "text": "Ball",
+      "category": "object",
+      "definition": "A round object used in games."
+    },
+    {
+      "id": "man",
+      "text": "Man",
+      "category": "person",
+      "definition": "An adult male person."
+    },
+    {
+      "id": "fight",
+      "text": "Fight",
+      "category": "action",
+      "definition": "A playful or serious contest between people."
+    },
+    {
+      "id": "snowball",
+      "text": "Snowball",
+      "category": "object",
+      "definition": "A ball of packed snow."
+    },
+    {
+      "id": "snowman",
+      "text": "Snowman",
+      "category": "object",
+      "definition": "A figure of a person built from snow."
+    },
+    {
+      "id": "snowball-fight",
+      "text": "Snowball Fight",
+      "category": "action",
+      "definition": "A playful battle where people throw snowballs."
+    },
+    {
+      "id": "wind",
+      "text": "Wind",
+      "category": "weather",
+      "definition": "Air moving across the ground."
+    },
+    {
+      "id": "cloud",
+      "text": "Cloud",
+      "category": "weather",
+      "definition": "A mass of tiny water drops floating in the sky."
+    },
+    {
+      "id": "storm",
+      "text": "Storm",
+      "category": "weather",
+      "definition": "Violent weather with strong wind, rain or snow."
+    },
+    {
+      "id": "hot",
+      "text": "Hot",
+      "category": "quality",
+      "definition": "Having a high temperature."
+    },
+    {
+      "id": "cold",
+      "text": "Cold",
+      "category": "quality",
+      "definition": "Having a low temperature."
+    },
+    {
+      "id": "warm",
+      "text": "Warm",
+      "category": "quality",
+      "definition": "Pleasantly between hot and cold."
+    },
+    {
+      "id": "sea",
+      "text": "Sea",
+      "category": "nature",
+      "definition": "A large body of salt water."
+    },
+    {
+      "id": "shell",
+      "text": "Shell",
+      "category": "object",
+      "definition": "The hard outer covering of a sea creature."
+    },
+    {
+      "id": "seashell",
+      "text": "Seashell",
+      "category": "nature",
+      "definition": "A shell of a saltwater mollusc."
+    },
+    {
+      "id": "horse",
+      "text": "Horse",
+      "category": "animal",
+      "definition": "A noble, fast four-legged mammal."
+    },
+    {
+      "id": "seahorse",
+      "text": "Seahorse",
+      "category": "animal",
+      "definition": "A delicate marine fish with a horse-like head."
+    },
+    {
+      "id": "star",
+      "text": "Star",
+      "category": "nature",
+      "definition": "A luminous point in the night sky."
+    },
+    {
+      "id": "fish",
+      "text": "Fish",
+      "category": "animal",
+      "definition": "A cold-blooded animal living in water."
+    },
+    {
+      "id": "starfish",
+      "text": "Starfish",
+      "category": "animal",
+      "definition": "A marine invertebrate with radiating arms."
+    },
+    {
+      "id": "sand",
+      "text": "Sand",
+      "category": "nature",
+      "definition": "Fine loose grains of worn rock."
+    },
+    {
+      "id": "castle",
+      "text": "Castle",
+      "category": "object",
+      "definition": "A fortified medieval structure."
+    },
+    {
+      "id": "sandcastle",
+      "text": "Sandcastle",
+      "category": "object",
+      "definition": "A model castle built from damp sand."
+    },
+    {
+      "id": "moon",
+      "text": "Moon",
+      "category": "nature",
+      "definition": "The natural satellite that orbits Earth."
+    },
+    {
+      "id": "moonlight",
+      "text": "Moonlight",
+      "category": "nature",
+      "definition": "The soft silver light shed by the moon."
+    },
+    {
+      "id": "shine",
+      "text": "Shine",
+      "category": "quality",
+      "definition": "To give off or reflect bright light."
+    },
+    {
+      "id": "sunshine",
+      "text": "Sunshine",
+      "category": "nature",
+      "definition": "Direct radiant light from the sun."
+    },
+    {
+      "id": "space",
+      "text": "Space",
+      "category": "nature",
+      "definition": "The boundless expanse beyond our atmosphere."
+    },
+    {
+      "id": "suit",
+      "text": "Suit",
+      "category": "object",
+      "definition": "Specialized protective clothing."
+    },
+    {
+      "id": "spacesuit",
+      "text": "Spacesuit",
+      "category": "object",
+      "definition": "Protective suit for exploring outer space."
+    },
+    {
+      "id": "starlight",
+      "text": "Starlight",
+      "category": "nature",
+      "definition": "Faint glimmering light from distant stars."
+    },
+    {
+      "id": "tree",
+      "text": "Tree",
+      "category": "nature",
+      "definition": "A woody perennial plant with trunk and crown."
+    },
+    {
+      "id": "house",
+      "text": "House",
+      "category": "object",
+      "definition": "A dwelling built for living."
+    },
+    {
+      "id": "treehouse",
+      "text": "Treehouse",
+      "category": "object",
+      "definition": "A shelter built within the branches of a tree."
+    },
+    {
+      "id": "wood",
+      "text": "Wood",
+      "category": "nature",
+      "definition": "The fibrous hard substance of trees."
+    },
+    {
+      "id": "land",
+      "text": "Land",
+      "category": "nature",
+      "definition": "The solid dry ground of the earth."
+    },
+    {
+      "id": "woodland",
+      "text": "Woodland",
+      "category": "nature",
+      "definition": "Land covered with thick woods and trees."
+    },
+    {
+      "id": "fire",
+      "text": "Fire",
+      "category": "nature",
+      "definition": "Combustion producing heat and flame."
+    },
+    {
+      "id": "camp",
+      "text": "Camp",
+      "category": "object",
+      "definition": "A place for temporary outdoor lodging."
+    },
+    {
+      "id": "campfire",
+      "text": "Campfire",
+      "category": "object",
+      "definition": "An outdoor fire at a campsite."
+    },
+    {
+      "id": "firefly",
+      "text": "Firefly",
+      "category": "animal",
+      "definition": "A nocturnal beetle that glows in the dark."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch-garden",
+      "name": "Sunny Garden",
+      "description": "Simple compound words to get you started.",
+      "order": 1,
+      "accentColor": "#F5A623"
+    },
+    {
+      "id": "ch-sky",
+      "name": "Sky \u0026 Season",
+      "description": "Chains, opposites and category rules.",
+      "order": 2,
+      "accentColor": "#4C8DF6"
+    },
+    {
+      "id": "ch-ocean",
+      "name": "Ocean \u0026 Sea",
+      "description": "Tides, marine life and coastal discoveries.",
+      "order": 3,
+      "accentColor": "#00B4D8"
+    },
+    {
+      "id": "ch-space",
+      "name": "Cosmic Voyage",
+      "description": "Reach for the stars and celestial bodies.",
+      "order": 4,
+      "accentColor": "#7209B7"
+    },
+    {
+      "id": "ch-forest",
+      "name": "Mystic Woods",
+      "description": "Shelters, flora and woodland secrets.",
+      "order": 5,
+      "accentColor": "#2D6A4F"
+    }
+  ],
+  "levels": [
+    {
+      "id": "garden-01",
+      "name": "First Bloom",
+      "description": "Join two words to make a new one.",
+      "chapterId": "ch-garden",
+      "order": 1,
+      "difficulty": "tutorial",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "flower",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sunflower",
+          "inputs": [
+            "sun",
+            "flower"
+          ],
+          "output": "sunflower",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sunflower",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 1,
+      "reward": {
+        "xp": 20,
+        "coins": 10,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "Think of a tall yellow plant that turns toward the sky.",
+          "targetWordId": "sunflower"
+        }
+      ],
+      "tutorialText": "Tap two words, then press COMBINE."
+    },
+    {
+      "id": "garden-02",
+      "name": "After the Rain",
+      "description": "Some words need a surprising partner.",
+      "chapterId": "ch-garden",
+      "order": 2,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "bow",
+          "count": 1
+        },
+        {
+          "wordId": "butter",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-rainbow",
+          "inputs": [
+            "rain",
+            "bow"
+          ],
+          "output": "rainbow",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "rainbow",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 1,
+      "reward": {
+        "xp": 20,
+        "coins": 10,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "Look for colours in the sky after a shower.",
+          "targetWordId": "rainbow"
+        },
+        {
+          "text": "Not every word is needed - butter is just along for the ride."
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "garden-03",
+      "name": "Garden Wonders",
+      "description": "Three discoveries, no competition for cards.",
+      "chapterId": "ch-garden",
+      "order": 3,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "flower",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "bow",
+          "count": 1
+        },
+        {
+          "wordId": "butter",
+          "count": 1
+        },
+        {
+          "wordId": "fly",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sunflower",
+          "inputs": [
+            "sun",
+            "flower"
+          ],
+          "output": "sunflower",
+          "kind": "compound"
+        },
+        {
+          "id": "r-rainbow",
+          "inputs": [
+            "rain",
+            "bow"
+          ],
+          "output": "rainbow",
+          "kind": "compound"
+        },
+        {
+          "id": "r-butterfly",
+          "inputs": [
+            "butter",
+            "fly"
+          ],
+          "output": "butterfly",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sunflower",
+          "isRequired": true
+        },
+        {
+          "wordId": "rainbow",
+          "isRequired": true
+        },
+        {
+          "wordId": "butterfly",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 3,
+      "reward": {
+        "xp": 30,
+        "coins": 15,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "One of the words is a flying insect.",
+          "targetWordId": "butterfly"
+        },
+        {
+          "text": "Weather words can team up with a curved shape.",
+          "targetWordId": "rainbow"
+        },
+        {
+          "text": "The sun is not only for tanning.",
+          "targetWordId": "sunflower"
+        }
+      ],
+      "tutorialText": "Match the pairs: combine words 2 by 2 to find all 3 garden wonders."
+    },
+    {
+      "id": "garden-04",
+      "name": "Grow a Plant",
+      "description": "Three words can combine at once - and spare cards matter.",
+      "chapterId": "ch-garden",
+      "order": 4,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "water",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 2
+        },
+        {
+          "wordId": "seed",
+          "count": 1
+        },
+        {
+          "wordId": "flower",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-plant-direct",
+          "inputs": [
+            "water",
+            "seed"
+          ],
+          "output": "plant",
+          "kind": "semantic"
+        },
+        {
+          "id": "r-plant",
+          "inputs": [
+            "water",
+            "sun",
+            "seed"
+          ],
+          "output": "plant",
+          "kind": "semantic"
+        },
+        {
+          "id": "r-sunflower",
+          "inputs": [
+            "sun",
+            "flower"
+          ],
+          "output": "sunflower",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "plant",
+          "isRequired": true
+        },
+        {
+          "wordId": "sunflower",
+          "isRequired": false
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 40,
+        "coins": 15,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "What does a seed need to grow? Water and Seed make a Plant!",
+          "targetWordId": "plant"
+        },
+        {
+          "text": "There are two suns. Is there a bonus for using one wisely?",
+          "targetWordId": "sunflower"
+        }
+      ],
+      "tutorialText": "Water and a seed grow into a plant! Add sun for extra radiance."
+    },
+    {
+      "id": "sky-01",
+      "name": "Two Ways to Shine",
+      "description": "This level has more than one valid solution.",
+      "chapterId": "ch-sky",
+      "order": 1,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "day",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "light",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-daylight-a",
+          "inputs": [
+            "day",
+            "light"
+          ],
+          "output": "daylight",
+          "kind": "compound"
+        },
+        {
+          "id": "r-daylight-b",
+          "inputs": [
+            "sun",
+            "light"
+          ],
+          "output": "daylight",
+          "kind": "semantic"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "daylight",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 1,
+      "reward": {
+        "xp": 30,
+        "coins": 15,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "The natural light of the day. Which word goes with light?",
+          "targetWordId": "daylight"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "sky-02",
+      "name": "Winter Play",
+      "description": "A two-step chain with a spare snow for a bonus.",
+      "chapterId": "ch-sky",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "snow",
+          "count": 2
+        },
+        {
+          "wordId": "ball",
+          "count": 1
+        },
+        {
+          "wordId": "fight",
+          "count": 1
+        },
+        {
+          "wordId": "man",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-snowball",
+          "inputs": [
+            "snow",
+            "ball"
+          ],
+          "output": "snowball",
+          "kind": "compound"
+        },
+        {
+          "id": "r-snowball-fight",
+          "inputs": [
+            "snowball",
+            "fight"
+          ],
+          "output": "snowball-fight",
+          "kind": "compound"
+        },
+        {
+          "id": "r-snowman",
+          "inputs": [
+            "snow",
+            "man"
+          ],
+          "output": "snowman",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "snowball-fight",
+          "isRequired": true
+        },
+        {
+          "wordId": "snowman",
+          "isRequired": false
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 45,
+        "coins": 20,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "You cannot start a snowball fight without a snowball.",
+          "targetWordId": "snowball-fight"
+        },
+        {
+          "text": "A snowman needs snow, too. Count your snow.",
+          "targetWordId": "snowman"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "sky-03",
+      "name": "Opposites Attract",
+      "description": "Opposites and in-betweens.",
+      "chapterId": "ch-sky",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "hot",
+          "count": 1
+        },
+        {
+          "wordId": "cold",
+          "count": 1
+        },
+        {
+          "wordId": "day",
+          "count": 1
+        },
+        {
+          "wordId": "night",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-warm",
+          "inputs": [
+            "hot",
+            "cold"
+          ],
+          "output": "warm",
+          "kind": "opposite"
+        },
+        {
+          "id": "r-twilight",
+          "inputs": [
+            "day",
+            "night"
+          ],
+          "output": "twilight",
+          "kind": "conceptual"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "warm",
+          "isRequired": true
+        },
+        {
+          "wordId": "twilight",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 45,
+        "coins": 20,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "What lies between hot and cold?",
+          "targetWordId": "warm"
+        },
+        {
+          "text": "What lies between day and night?",
+          "targetWordId": "twilight"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "sky-04",
+      "name": "Brewing Storm",
+      "description": "Category rules: any two weather words make a storm.",
+      "chapterId": "ch-sky",
+      "order": 4,
+      "difficulty": "expert",
+      "metadata": {
+        "author": "Word Discovery",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "cloud",
+          "count": 1
+        },
+        {
+          "wordId": "bow",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-rainbow",
+          "inputs": [
+            "rain",
+            "bow"
+          ],
+          "output": "rainbow",
+          "kind": "compound"
+        },
+        {
+          "id": "r-storm",
+          "inputs": [
+            "#weather",
+            "#weather"
+          ],
+          "output": "storm",
+          "kind": "category"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "storm",
+          "isRequired": true
+        },
+        {
+          "wordId": "rainbow",
+          "isRequired": false
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 60,
+        "coins": 25,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "Two weather words are enough. Which ones do you need to keep?",
+          "targetWordId": "storm"
+        },
+        {
+          "text": "Rain has another partner besides the weather words.",
+          "targetWordId": "rainbow"
+        }
+      ],
+      "tutorialText": "Category recipes accept any word of a category."
+    },
+    {
+      "id": "ocean-01",
+      "name": "Shore Treasures",
+      "description": "Explore the shoreline for wonders left by the tide.",
+      "chapterId": "ch-ocean",
+      "order": 1,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "sea",
+          "count": 1
+        },
+        {
+          "wordId": "shell",
+          "count": 1
+        },
+        {
+          "wordId": "star",
+          "count": 1
+        },
+        {
+          "wordId": "fish",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-seashell",
+          "inputs": [
+            "sea",
+            "shell"
+          ],
+          "output": "seashell",
+          "kind": "compound"
+        },
+        {
+          "id": "r-starfish",
+          "inputs": [
+            "star",
+            "fish"
+          ],
+          "output": "starfish",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "seashell",
+          "isRequired": true
+        },
+        {
+          "wordId": "starfish",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 30,
+        "coins": 15,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "What do you find in the sea that has a shell?",
+          "targetWordId": "seashell"
+        },
+        {
+          "text": "Combine a celestial shape with an aquatic creature.",
+          "targetWordId": "starfish"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "ocean-02",
+      "name": "Creatures of the Deep",
+      "description": "Find curious animals swimming in the blue.",
+      "chapterId": "ch-ocean",
+      "order": 2,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "sea",
+          "count": 1
+        },
+        {
+          "wordId": "horse",
+          "count": 1
+        },
+        {
+          "wordId": "star",
+          "count": 1
+        },
+        {
+          "wordId": "fish",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-seahorse",
+          "inputs": [
+            "sea",
+            "horse"
+          ],
+          "output": "seahorse",
+          "kind": "compound"
+        },
+        {
+          "id": "r-starfish",
+          "inputs": [
+            "star",
+            "fish"
+          ],
+          "output": "starfish",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "seahorse",
+          "isRequired": true
+        },
+        {
+          "wordId": "starfish",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 30,
+        "coins": 15,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "Which creature gallops through the ocean currents?",
+          "targetWordId": "seahorse"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "ocean-03",
+      "name": "Sandy Castles",
+      "description": "Build along the seashore before the tide comes in.",
+      "chapterId": "ch-ocean",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "castle",
+          "count": 1
+        },
+        {
+          "wordId": "sea",
+          "count": 1
+        },
+        {
+          "wordId": "shell",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sandcastle",
+          "inputs": [
+            "sand",
+            "castle"
+          ],
+          "output": "sandcastle",
+          "kind": "compound"
+        },
+        {
+          "id": "r-seashell",
+          "inputs": [
+            "sea",
+            "shell"
+          ],
+          "output": "seashell",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sandcastle",
+          "isRequired": true
+        },
+        {
+          "wordId": "seashell",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 35,
+        "coins": 20,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "A fortress built along the shore from grains of sand.",
+          "targetWordId": "sandcastle"
+        },
+        {
+          "text": "A hard ocean casing found washed up on the beach.",
+          "targetWordId": "seashell"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "space-01",
+      "name": "Moonlit Night",
+      "description": "The calm silver radiance of our lunar companion.",
+      "chapterId": "ch-space",
+      "order": 1,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "moon",
+          "count": 1
+        },
+        {
+          "wordId": "light",
+          "count": 1
+        },
+        {
+          "wordId": "night",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-moonlight",
+          "inputs": [
+            "moon",
+            "light"
+          ],
+          "output": "moonlight",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "moonlight",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 1,
+      "reward": {
+        "xp": 35,
+        "coins": 15,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "The soft silver glow cast across the night sky.",
+          "targetWordId": "moonlight"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "space-02",
+      "name": "Stellar Wonders",
+      "description": "Lights from above that brighten night and day.",
+      "chapterId": "ch-space",
+      "order": 2,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "shine",
+          "count": 1
+        },
+        {
+          "wordId": "star",
+          "count": 1
+        },
+        {
+          "wordId": "light",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sunshine",
+          "inputs": [
+            "sun",
+            "shine"
+          ],
+          "output": "sunshine",
+          "kind": "compound"
+        },
+        {
+          "id": "r-starlight",
+          "inputs": [
+            "star",
+            "light"
+          ],
+          "output": "starlight",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sunshine",
+          "isRequired": true
+        },
+        {
+          "wordId": "starlight",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 40,
+        "coins": 20,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "Warm golden rays streaming down from our daytime star.",
+          "targetWordId": "sunshine"
+        },
+        {
+          "text": "Distant twinkling gleam from far away in the night.",
+          "targetWordId": "starlight"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "space-03",
+      "name": "Cosmic Explorer",
+      "description": "Suit up to venture across the void.",
+      "chapterId": "ch-space",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "space",
+          "count": 1
+        },
+        {
+          "wordId": "suit",
+          "count": 1
+        },
+        {
+          "wordId": "moon",
+          "count": 1
+        },
+        {
+          "wordId": "light",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-spacesuit",
+          "inputs": [
+            "space",
+            "suit"
+          ],
+          "output": "spacesuit",
+          "kind": "compound"
+        },
+        {
+          "id": "r-moonlight",
+          "inputs": [
+            "moon",
+            "light"
+          ],
+          "output": "moonlight",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "spacesuit",
+          "isRequired": true
+        },
+        {
+          "wordId": "moonlight",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 45,
+        "coins": 25,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "Protective gear worn by astronauts in the cosmos.",
+          "targetWordId": "spacesuit"
+        },
+        {
+          "text": "Gentle glow from our celestial neighbor.",
+          "targetWordId": "moonlight"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "forest-01",
+      "name": "Hideaway",
+      "description": "A cosy shelter perched high in the branches.",
+      "chapterId": "ch-forest",
+      "order": 1,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "tree",
+          "count": 1
+        },
+        {
+          "wordId": "house",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-treehouse",
+          "inputs": [
+            "tree",
+            "house"
+          ],
+          "output": "treehouse",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "treehouse",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 1,
+      "reward": {
+        "xp": 40,
+        "coins": 20,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "A cozy wooden shelter perched high up in the branches.",
+          "targetWordId": "treehouse"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "forest-02",
+      "name": "Night in the Woods",
+      "description": "Warm embers and glowing beetles in the dark.",
+      "chapterId": "ch-forest",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "fire",
+          "count": 2
+        },
+        {
+          "wordId": "camp",
+          "count": 1
+        },
+        {
+          "wordId": "fly",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-campfire",
+          "inputs": [
+            "camp",
+            "fire"
+          ],
+          "output": "campfire",
+          "kind": "compound"
+        },
+        {
+          "id": "r-firefly",
+          "inputs": [
+            "fire",
+            "fly"
+          ],
+          "output": "firefly",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "campfire",
+          "isRequired": true
+        },
+        {
+          "wordId": "firefly",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 45,
+        "coins": 25,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "A warm gathering flame built in the wild outdoors.",
+          "targetWordId": "campfire"
+        },
+        {
+          "text": "A tiny glowing insect that lights up the dark woods.",
+          "targetWordId": "firefly"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "forest-03",
+      "name": "Ancient Canopy",
+      "description": "Vast green expanses and tree dwellings.",
+      "chapterId": "ch-forest",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "wood",
+          "count": 1
+        },
+        {
+          "wordId": "land",
+          "count": 1
+        },
+        {
+          "wordId": "tree",
+          "count": 1
+        },
+        {
+          "wordId": "house",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-woodland",
+          "inputs": [
+            "wood",
+            "land"
+          ],
+          "output": "woodland",
+          "kind": "compound"
+        },
+        {
+          "id": "r-treehouse",
+          "inputs": [
+            "tree",
+            "house"
+          ],
+          "output": "treehouse",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "woodland",
+          "isRequired": true
+        },
+        {
+          "wordId": "treehouse",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 50,
+        "coins": 30,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "A vast natural landscape blanketed with trees.",
+          "targetWordId": "woodland"
+        },
+        {
+          "text": "A secret elevated hideaway among the leaves.",
+          "targetWordId": "treehouse"
+        }
+      ],
+      "tutorialText": ""
+    }
+  ],
+  "freeDiscovery": {
+    "startWords": [
+      "sun",
+      "flower",
+      "rain",
+      "bow",
+      "butter",
+      "fly",
+      "water",
+      "seed",
+      "day",
+      "night",
+      "light",
+      "snow",
+      "ball",
+      "man",
+      "fight",
+      "wind",
+      "cloud",
+      "hot",
+      "cold",
+      "sea",
+      "shell",
+      "horse",
+      "star",
+      "fish",
+      "sand",
+      "castle",
+      "moon",
+      "shine",
+      "space",
+      "suit",
+      "tree",
+      "house",
+      "wood",
+      "land",
+      "fire",
+      "camp"
+    ],
+    "recipes": [
+      {
+        "id": "f-sunflower",
+        "inputs": [
+          "sun",
+          "flower"
+        ],
+        "output": "sunflower",
+        "kind": "compound"
+      },
+      {
+        "id": "f-rainbow",
+        "inputs": [
+          "rain",
+          "bow"
+        ],
+        "output": "rainbow",
+        "kind": "compound"
+      },
+      {
+        "id": "f-butterfly",
+        "inputs": [
+          "butter",
+          "fly"
+        ],
+        "output": "butterfly",
+        "kind": "compound"
+      },
+      {
+        "id": "f-plant-direct",
+        "inputs": [
+          "water",
+          "seed"
+        ],
+        "output": "plant",
+        "kind": "semantic"
+      },
+      {
+        "id": "f-plant",
+        "inputs": [
+          "water",
+          "sun",
+          "seed"
+        ],
+        "output": "plant",
+        "kind": "semantic"
+      },
+      {
+        "id": "f-daylight-a",
+        "inputs": [
+          "day",
+          "light"
+        ],
+        "output": "daylight",
+        "kind": "compound"
+      },
+      {
+        "id": "f-daylight-b",
+        "inputs": [
+          "sun",
+          "light"
+        ],
+        "output": "daylight",
+        "kind": "semantic"
+      },
+      {
+        "id": "f-snowball",
+        "inputs": [
+          "snow",
+          "ball"
+        ],
+        "output": "snowball",
+        "kind": "compound"
+      },
+      {
+        "id": "f-snowball-fight",
+        "inputs": [
+          "snowball",
+          "fight"
+        ],
+        "output": "snowball-fight",
+        "kind": "compound"
+      },
+      {
+        "id": "f-snowman",
+        "inputs": [
+          "snow",
+          "man"
+        ],
+        "output": "snowman",
+        "kind": "compound"
+      },
+      {
+        "id": "f-warm",
+        "inputs": [
+          "hot",
+          "cold"
+        ],
+        "output": "warm",
+        "kind": "opposite"
+      },
+      {
+        "id": "f-twilight",
+        "inputs": [
+          "day",
+          "night"
+        ],
+        "output": "twilight",
+        "kind": "conceptual"
+      },
+      {
+        "id": "f-storm",
+        "inputs": [
+          "#weather",
+          "#weather"
+        ],
+        "output": "storm",
+        "kind": "category"
+      },
+      {
+        "id": "f-seashell",
+        "inputs": [
+          "sea",
+          "shell"
+        ],
+        "output": "seashell",
+        "kind": "compound"
+      },
+      {
+        "id": "f-seahorse",
+        "inputs": [
+          "sea",
+          "horse"
+        ],
+        "output": "seahorse",
+        "kind": "compound"
+      },
+      {
+        "id": "f-starfish",
+        "inputs": [
+          "star",
+          "fish"
+        ],
+        "output": "starfish",
+        "kind": "compound"
+      },
+      {
+        "id": "f-sandcastle",
+        "inputs": [
+          "sand",
+          "castle"
+        ],
+        "output": "sandcastle",
+        "kind": "compound"
+      },
+      {
+        "id": "f-moonlight",
+        "inputs": [
+          "moon",
+          "light"
+        ],
+        "output": "moonlight",
+        "kind": "compound"
+      },
+      {
+        "id": "f-sunshine",
+        "inputs": [
+          "sun",
+          "shine"
+        ],
+        "output": "sunshine",
+        "kind": "compound"
+      },
+      {
+        "id": "f-spacesuit",
+        "inputs": [
+          "space",
+          "suit"
+        ],
+        "output": "spacesuit",
+        "kind": "compound"
+      },
+      {
+        "id": "f-starlight",
+        "inputs": [
+          "star",
+          "light"
+        ],
+        "output": "starlight",
+        "kind": "compound"
+      },
+      {
+        "id": "f-treehouse",
+        "inputs": [
+          "tree",
+          "house"
+        ],
+        "output": "treehouse",
+        "kind": "compound"
+      },
+      {
+        "id": "f-campfire",
+        "inputs": [
+          "camp",
+          "fire"
+        ],
+        "output": "campfire",
+        "kind": "compound"
+      },
+      {
+        "id": "f-firefly",
+        "inputs": [
+          "fire",
+          "fly"
+        ],
+        "output": "firefly",
+        "kind": "compound"
+      },
+      {
+        "id": "f-woodland",
+        "inputs": [
+          "wood",
+          "land"
+        ],
+        "output": "woodland",
+        "kind": "compound"
+      }
+    ]
+  }
+}
