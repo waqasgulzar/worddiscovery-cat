@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "words": [
     {
       "id": "sun",
@@ -354,6 +354,378 @@
       "text": "Firefly",
       "category": "animal",
       "definition": "A nocturnal beetle that glows in the dark."
+    },
+    {
+      "id": "ice",
+      "text": "Ice",
+      "category": "nature",
+      "definition": "Frozen water, a brittle crystalline solid."
+    },
+    {
+      "id": "gold",
+      "text": "Gold",
+      "category": "object",
+      "definition": "A yellow precious metal valued for jewelry and coinage."
+    },
+    {
+      "id": "iron",
+      "text": "Iron",
+      "category": "object",
+      "definition": "A strong, hard magnetic silvery-gray metal."
+    },
+    {
+      "id": "metal",
+      "text": "Metal",
+      "category": "object",
+      "definition": "A solid material typically hard, shiny, and ductile."
+    },
+    {
+      "id": "dune",
+      "text": "Dune",
+      "category": "nature",
+      "definition": "A mound or ridge of sand formed by the wind."
+    },
+    {
+      "id": "sandstorm",
+      "text": "Sandstorm",
+      "category": "weather",
+      "definition": "A strong wind carrying clouds of sand."
+    },
+    {
+      "id": "heat",
+      "text": "Heat",
+      "category": "nature",
+      "definition": "High temperature or warmth."
+    },
+    {
+      "id": "mirage",
+      "text": "Mirage",
+      "category": "nature",
+      "definition": "An optical illusion caused by atmospheric conditions."
+    },
+    {
+      "id": "glass",
+      "text": "Glass",
+      "category": "object",
+      "definition": "A hard, brittle, transparent solid made from melted sand."
+    },
+    {
+      "id": "palm",
+      "text": "Palm",
+      "category": "nature",
+      "definition": "A tropical tree with large fan-shaped leaves."
+    },
+    {
+      "id": "oasis",
+      "text": "Oasis",
+      "category": "nature",
+      "definition": "A fertile spot in a desert where water is found."
+    },
+    {
+      "id": "mud",
+      "text": "Mud",
+      "category": "nature",
+      "definition": "Soft, sticky matter resulting from mixing earth and water."
+    },
+    {
+      "id": "pan",
+      "text": "Pan",
+      "category": "object",
+      "definition": "A shallow container used for cooking food."
+    },
+    {
+      "id": "cake",
+      "text": "Cake",
+      "category": "food",
+      "definition": "A sweet baked food made from flour and sugar."
+    },
+    {
+      "id": "egg",
+      "text": "Egg",
+      "category": "food",
+      "definition": "An oval body produced by birds, widely eaten as food."
+    },
+    {
+      "id": "pancake",
+      "text": "Pancake",
+      "category": "food",
+      "definition": "A thin, flat cake of batter fried on both sides."
+    },
+    {
+      "id": "omelet",
+      "text": "Omelet",
+      "category": "food",
+      "definition": "A dish of beaten eggs cooked in a frying pan."
+    },
+    {
+      "id": "milk",
+      "text": "Milk",
+      "category": "food",
+      "definition": "A nutrient-rich liquid food."
+    },
+    {
+      "id": "shake",
+      "text": "Shake",
+      "category": "action",
+      "definition": "Move quickly up and down or back and forth."
+    },
+    {
+      "id": "berry",
+      "text": "Berry",
+      "category": "food",
+      "definition": "A small round juicy fruit without a stone."
+    },
+    {
+      "id": "milkshake",
+      "text": "Milkshake",
+      "category": "food",
+      "definition": "A cold drink made of milk, ice cream, and flavouring."
+    },
+    {
+      "id": "smoothie",
+      "text": "Smoothie",
+      "category": "food",
+      "definition": "A thick, smooth beverage made of blended fruits."
+    },
+    {
+      "id": "tea",
+      "text": "Tea",
+      "category": "food",
+      "definition": "A hot drink made by infusing dried crushed leaves in water."
+    },
+    {
+      "id": "pot",
+      "text": "Pot",
+      "category": "object",
+      "definition": "A container typically rounded or cylindrical used for cooking."
+    },
+    {
+      "id": "cup",
+      "text": "Cup",
+      "category": "object",
+      "definition": "A small bowl-shaped container for drinking from."
+    },
+    {
+      "id": "teapot",
+      "text": "Teapot",
+      "category": "object",
+      "definition": "A pot with a handle and spout for brewing tea."
+    },
+    {
+      "id": "teacup",
+      "text": "Teacup",
+      "category": "object",
+      "definition": "A cup from which tea is drunk."
+    },
+    {
+      "id": "frost",
+      "text": "Frost",
+      "category": "weather",
+      "definition": "A deposit of small white ice crystals."
+    },
+    {
+      "id": "bite",
+      "text": "Bite",
+      "category": "action",
+      "definition": "Use the teeth to cut into or grip something."
+    },
+    {
+      "id": "frostbite",
+      "text": "Frostbite",
+      "category": "nature",
+      "definition": "Injury to body tissues caused by exposure to extreme cold."
+    },
+    {
+      "id": "icicle",
+      "text": "Icicle",
+      "category": "nature",
+      "definition": "A hanging, tapering piece of ice formed by dripping water freezing."
+    },
+    {
+      "id": "berg",
+      "text": "Berg",
+      "category": "nature",
+      "definition": "A large mass of ice or mountain."
+    },
+    {
+      "id": "iceberg",
+      "text": "Iceberg",
+      "category": "nature",
+      "definition": "A large floating mass of ice detached from a glacier."
+    },
+    {
+      "id": "blizzard",
+      "text": "Blizzard",
+      "category": "weather",
+      "definition": "A severe snowstorm with high winds."
+    },
+    {
+      "id": "peak",
+      "text": "Peak",
+      "category": "nature",
+      "definition": "The pointed top of a mountain."
+    },
+    {
+      "id": "snowpeak",
+      "text": "Snowpeak",
+      "category": "nature",
+      "definition": "A mountain summit covered with snow."
+    },
+    {
+      "id": "melt",
+      "text": "Melt",
+      "category": "nature",
+      "definition": "Make or become liquefied by heat."
+    },
+    {
+      "id": "stone",
+      "text": "Stone",
+      "category": "nature",
+      "definition": "Hard solid non-metallic mineral matter."
+    },
+    {
+      "id": "wall",
+      "text": "Wall",
+      "category": "object",
+      "definition": "A continuous vertical brick or stone structure."
+    },
+    {
+      "id": "gate",
+      "text": "Gate",
+      "category": "object",
+      "definition": "A hinged barrier used to close an opening in a wall."
+    },
+    {
+      "id": "fortress",
+      "text": "Fortress",
+      "category": "place",
+      "definition": "A military stronghold, especially a strongly fortified town."
+    },
+    {
+      "id": "crown",
+      "text": "Crown",
+      "category": "object",
+      "definition": "An ornamental circular headdress worn by a monarch."
+    },
+    {
+      "id": "ring",
+      "text": "Ring",
+      "category": "object",
+      "definition": "A small circular band, typically of precious metal."
+    },
+    {
+      "id": "royalty",
+      "text": "Royalty",
+      "category": "person",
+      "definition": "People of royal status or monarchical dignity."
+    },
+    {
+      "id": "jewelry",
+      "text": "Jewelry",
+      "category": "object",
+      "definition": "Personal ornaments such as necklaces and rings."
+    },
+    {
+      "id": "sword",
+      "text": "Sword",
+      "category": "object",
+      "definition": "A weapon with a long metal blade and hilt."
+    },
+    {
+      "id": "shield",
+      "text": "Shield",
+      "category": "object",
+      "definition": "A broad piece of armor carried on the arm for defense."
+    },
+    {
+      "id": "knight",
+      "text": "Knight",
+      "category": "person",
+      "definition": "A medieval warrior of noble birth who served a king."
+    },
+    {
+      "id": "armor",
+      "text": "Armor",
+      "category": "object",
+      "definition": "The metal coverings formerly worn by soldiers in battle."
+    },
+    {
+      "id": "wire",
+      "text": "Wire",
+      "category": "object",
+      "definition": "Metal drawn out into the form of a thin flexible thread."
+    },
+    {
+      "id": "net",
+      "text": "Net",
+      "category": "object",
+      "definition": "Open-meshed fabric or interconnected communication grid."
+    },
+    {
+      "id": "code",
+      "text": "Code",
+      "category": "general",
+      "definition": "Program instructions for a computer."
+    },
+    {
+      "id": "internet",
+      "text": "Internet",
+      "category": "general",
+      "definition": "A global computer network providing information facilities."
+    },
+    {
+      "id": "website",
+      "text": "Website",
+      "category": "general",
+      "definition": "A set of related web pages located under a single domain."
+    },
+    {
+      "id": "beam",
+      "text": "Beam",
+      "category": "nature",
+      "definition": "A ray or shaft of light."
+    },
+    {
+      "id": "crystal",
+      "text": "Crystal",
+      "category": "nature",
+      "definition": "A clear, transparent mineral or glass resembling ice."
+    },
+    {
+      "id": "laser",
+      "text": "Laser",
+      "category": "object",
+      "definition": "A device that generates an intense beam of coherent light."
+    },
+    {
+      "id": "hologram",
+      "text": "Hologram",
+      "category": "object",
+      "definition": "A three-dimensional image formed by light beams."
+    },
+    {
+      "id": "bot",
+      "text": "Bot",
+      "category": "object",
+      "definition": "An autonomous program or mechanical automaton."
+    },
+    {
+      "id": "chip",
+      "text": "Chip",
+      "category": "object",
+      "definition": "A tiny wafer of semiconducting material used in electronics."
+    },
+    {
+      "id": "robot",
+      "text": "Robot",
+      "category": "object",
+      "definition": "A machine capable of carrying out complex actions automatically."
+    },
+    {
+      "id": "android",
+      "text": "Android",
+      "category": "object",
+      "definition": "A robot with a human appearance."
     }
   ],
   "chapters": [
@@ -366,14 +738,14 @@
     },
     {
       "id": "ch-sky",
-      "name": "Sky \u0026 Season",
+      "name": "Sky & Season",
       "description": "Chains, opposites and category rules.",
       "order": 2,
       "accentColor": "#4C8DF6"
     },
     {
       "id": "ch-ocean",
-      "name": "Ocean \u0026 Sea",
+      "name": "Ocean & Sea",
       "description": "Tides, marine life and coastal discoveries.",
       "order": 3,
       "accentColor": "#00B4D8"
@@ -391,6 +763,41 @@
       "description": "Shelters, flora and woodland secrets.",
       "order": 5,
       "accentColor": "#2D6A4F"
+    },
+    {
+      "id": "ch-desert",
+      "name": "Desert Oasis",
+      "description": "Sands, dunes, mirages and ancient wonders.",
+      "order": 6,
+      "accentColor": "#E76F51"
+    },
+    {
+      "id": "ch-kitchen",
+      "name": "Cozy Kitchen",
+      "description": "Culinary delights, beverages and baked treats.",
+      "order": 7,
+      "accentColor": "#F4A261"
+    },
+    {
+      "id": "ch-frozen",
+      "name": "Frozen Peak",
+      "description": "Glaciers, blizzards and frostbitten heights.",
+      "order": 8,
+      "accentColor": "#90E0EF"
+    },
+    {
+      "id": "ch-kingdom",
+      "name": "Ancient Kingdom",
+      "description": "Fortresses, royalty and chivalrous knights.",
+      "order": 9,
+      "accentColor": "#D4A373"
+    },
+    {
+      "id": "ch-tech",
+      "name": "Tech Frontier",
+      "description": "Networks, lasers, algorithms and robotics.",
+      "order": 10,
+      "accentColor": "#06D6A0"
     }
   ],
   "levels": [
@@ -1671,6 +2078,1071 @@
         }
       ],
       "tutorialText": ""
+    },
+    {
+      "id": "desert-01",
+      "name": "Golden Dunes",
+      "description": "Shape the desert dunes and hot desert glass.",
+      "chapterId": "ch-desert",
+      "order": 1,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-desert",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "sand",
+          "count": 2
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-dune",
+          "inputs": [
+            "sand",
+            "wind"
+          ],
+          "output": "dune",
+          "kind": "compound"
+        },
+        {
+          "id": "r-glass",
+          "inputs": [
+            "sand",
+            "sun"
+          ],
+          "output": "glass",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "dune",
+          "isRequired": true
+        },
+        {
+          "wordId": "glass",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Wind shapes sand dunes, while sunlight warms the grains.",
+          "targetWordId": "dune"
+        }
+      ]
+    },
+    {
+      "id": "desert-02",
+      "name": "Desert Mirage",
+      "description": "Harness intense desert heat to produce mirage and storms.",
+      "chapterId": "ch-desert",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-desert",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "heat",
+          "count": 2
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-mirage",
+          "inputs": [
+            "sun",
+            "heat"
+          ],
+          "output": "mirage",
+          "kind": "compound"
+        },
+        {
+          "id": "r-sandstorm",
+          "inputs": [
+            "wind",
+            "heat"
+          ],
+          "output": "sandstorm",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "mirage",
+          "isRequired": true
+        },
+        {
+          "wordId": "sandstorm",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Heat against sun creates a mirage, and with wind stirs a sandstorm.",
+          "targetWordId": "mirage"
+        }
+      ]
+    },
+    {
+      "id": "desert-03",
+      "name": "Oasis Springs",
+      "description": "Find water in the sands to grow an oasis.",
+      "chapterId": "ch-desert",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-desert",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "palm",
+          "count": 1
+        },
+        {
+          "wordId": "water",
+          "count": 2
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-oasis",
+          "inputs": [
+            "palm",
+            "water"
+          ],
+          "output": "oasis",
+          "kind": "compound"
+        },
+        {
+          "id": "r-mud",
+          "inputs": [
+            "water",
+            "sand"
+          ],
+          "output": "mud",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "oasis",
+          "isRequired": true
+        },
+        {
+          "wordId": "mud",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Water sustains palms and softens sand into mud.",
+          "targetWordId": "oasis"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-01",
+      "name": "Morning Feast",
+      "description": "Cook delicious pancakes and fresh breakfast omelet.",
+      "chapterId": "ch-kitchen",
+      "order": 1,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kitchen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "pan",
+          "count": 2
+        },
+        {
+          "wordId": "cake",
+          "count": 1
+        },
+        {
+          "wordId": "egg",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-pancake",
+          "inputs": [
+            "pan",
+            "cake"
+          ],
+          "output": "pancake",
+          "kind": "compound"
+        },
+        {
+          "id": "r-omelet",
+          "inputs": [
+            "egg",
+            "pan"
+          ],
+          "output": "omelet",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "pancake",
+          "isRequired": true
+        },
+        {
+          "wordId": "omelet",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "The pan cooks both cake batter and beaten eggs.",
+          "targetWordId": "pancake"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-02",
+      "name": "Sweet Chill",
+      "description": "Blend fruits and dairy into refreshing shakes.",
+      "chapterId": "ch-kitchen",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kitchen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "milk",
+          "count": 2
+        },
+        {
+          "wordId": "shake",
+          "count": 1
+        },
+        {
+          "wordId": "berry",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-milkshake",
+          "inputs": [
+            "milk",
+            "shake"
+          ],
+          "output": "milkshake",
+          "kind": "compound"
+        },
+        {
+          "id": "r-smoothie",
+          "inputs": [
+            "milk",
+            "berry"
+          ],
+          "output": "smoothie",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "milkshake",
+          "isRequired": true
+        },
+        {
+          "wordId": "smoothie",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Milk forms the base for both delicious cold drinks.",
+          "targetWordId": "milkshake"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-03",
+      "name": "Tea Time",
+      "description": "Craft fine pots and cups for afternoon tea.",
+      "chapterId": "ch-kitchen",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kitchen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "tea",
+          "count": 2
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "cup",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-teapot",
+          "inputs": [
+            "tea",
+            "pot"
+          ],
+          "output": "teapot",
+          "kind": "compound"
+        },
+        {
+          "id": "r-teacup",
+          "inputs": [
+            "tea",
+            "cup"
+          ],
+          "output": "teacup",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "teapot",
+          "isRequired": true
+        },
+        {
+          "wordId": "teacup",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Pair tea with pot and cup for a perfect serving.",
+          "targetWordId": "teapot"
+        }
+      ]
+    },
+    {
+      "id": "frozen-01",
+      "name": "Frostbite Valley",
+      "description": "Endure the icy chill of the freezing canyon.",
+      "chapterId": "ch-frozen",
+      "order": 1,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-frozen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "frost",
+          "count": 2
+        },
+        {
+          "wordId": "bite",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-frostbite",
+          "inputs": [
+            "frost",
+            "bite"
+          ],
+          "output": "frostbite",
+          "kind": "compound"
+        },
+        {
+          "id": "r-icicle",
+          "inputs": [
+            "ice",
+            "frost"
+          ],
+          "output": "icicle",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "frostbite",
+          "isRequired": true
+        },
+        {
+          "wordId": "icicle",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Frost bites deeply and crystallizes ice.",
+          "targetWordId": "frostbite"
+        }
+      ]
+    },
+    {
+      "id": "frozen-02",
+      "name": "Glacier Watch",
+      "description": "Carve massive icebergs amidst raging blizzards.",
+      "chapterId": "ch-frozen",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-frozen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "ice",
+          "count": 2
+        },
+        {
+          "wordId": "berg",
+          "count": 1
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-iceberg",
+          "inputs": [
+            "ice",
+            "berg"
+          ],
+          "output": "iceberg",
+          "kind": "compound"
+        },
+        {
+          "id": "r-blizzard",
+          "inputs": [
+            "ice",
+            "wind"
+          ],
+          "output": "blizzard",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "iceberg",
+          "isRequired": true
+        },
+        {
+          "wordId": "blizzard",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Ice combines with towering bergs and howling winds.",
+          "targetWordId": "iceberg"
+        }
+      ]
+    },
+    {
+      "id": "frozen-03",
+      "name": "Snow Crown",
+      "description": "Conquer the snow-capped summit.",
+      "chapterId": "ch-frozen",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-frozen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "snow",
+          "count": 2
+        },
+        {
+          "wordId": "peak",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-snowpeak",
+          "inputs": [
+            "snow",
+            "peak"
+          ],
+          "output": "snowpeak",
+          "kind": "compound"
+        },
+        {
+          "id": "r-melt",
+          "inputs": [
+            "snow",
+            "sun"
+          ],
+          "output": "melt",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "snowpeak",
+          "isRequired": true
+        },
+        {
+          "wordId": "melt",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Snow crowns high peaks while sunlight melts the drifts.",
+          "targetWordId": "snowpeak"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-01",
+      "name": "Castle Gate",
+      "description": "Build imposing stone castles and heavy fortress walls.",
+      "chapterId": "ch-kingdom",
+      "order": 1,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kingdom",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "wall",
+          "count": 1
+        },
+        {
+          "wordId": "gate",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-castle",
+          "inputs": [
+            "stone",
+            "wall"
+          ],
+          "output": "castle",
+          "kind": "compound"
+        },
+        {
+          "id": "r-fortress",
+          "inputs": [
+            "castle",
+            "gate"
+          ],
+          "output": "fortress",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "castle",
+          "isRequired": true
+        },
+        {
+          "wordId": "fortress",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Stone walls rise into a castle, fortified by strong gates.",
+          "targetWordId": "castle"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-02",
+      "name": "Royal Throne",
+      "description": "Craft regal crowns and timeless jewelry.",
+      "chapterId": "ch-kingdom",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kingdom",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "gold",
+          "count": 2
+        },
+        {
+          "wordId": "crown",
+          "count": 1
+        },
+        {
+          "wordId": "ring",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-royalty",
+          "inputs": [
+            "gold",
+            "crown"
+          ],
+          "output": "royalty",
+          "kind": "compound"
+        },
+        {
+          "id": "r-jewelry",
+          "inputs": [
+            "gold",
+            "ring"
+          ],
+          "output": "jewelry",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "royalty",
+          "isRequired": true
+        },
+        {
+          "wordId": "jewelry",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Pure gold adorns both royal crowns and precious rings.",
+          "targetWordId": "royalty"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-03",
+      "name": "Knight Guard",
+      "description": "Equip brave warriors with swords and heavy armor.",
+      "chapterId": "ch-kingdom",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kingdom",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "iron",
+          "count": 2
+        },
+        {
+          "wordId": "sword",
+          "count": 1
+        },
+        {
+          "wordId": "shield",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-knight",
+          "inputs": [
+            "iron",
+            "sword"
+          ],
+          "output": "knight",
+          "kind": "compound"
+        },
+        {
+          "id": "r-armor",
+          "inputs": [
+            "iron",
+            "shield"
+          ],
+          "output": "armor",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "knight",
+          "isRequired": true
+        },
+        {
+          "wordId": "armor",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Iron forges a knight's weapon and protective armor.",
+          "targetWordId": "knight"
+        }
+      ]
+    },
+    {
+      "id": "tech-01",
+      "name": "Digital Grid",
+      "description": "Weave cables and code into the modern web.",
+      "chapterId": "ch-tech",
+      "order": 1,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-tech",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "wire",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 2
+        },
+        {
+          "wordId": "code",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-internet",
+          "inputs": [
+            "wire",
+            "net"
+          ],
+          "output": "internet",
+          "kind": "compound"
+        },
+        {
+          "id": "r-website",
+          "inputs": [
+            "code",
+            "net"
+          ],
+          "output": "website",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "internet",
+          "isRequired": true
+        },
+        {
+          "wordId": "website",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "The network connects wiring to code.",
+          "targetWordId": "internet"
+        }
+      ]
+    },
+    {
+      "id": "tech-02",
+      "name": "Laser Core",
+      "description": "Focus pure light into lasers and holographic projections.",
+      "chapterId": "ch-tech",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-tech",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "light",
+          "count": 1
+        },
+        {
+          "wordId": "beam",
+          "count": 1
+        },
+        {
+          "wordId": "crystal",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-laser",
+          "inputs": [
+            "light",
+            "beam"
+          ],
+          "output": "laser",
+          "kind": "compound"
+        },
+        {
+          "id": "r-hologram",
+          "inputs": [
+            "laser",
+            "crystal"
+          ],
+          "output": "hologram",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "laser",
+          "isRequired": true
+        },
+        {
+          "wordId": "hologram",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "A beam of light produces a laser, focused by crystal.",
+          "targetWordId": "laser"
+        }
+      ]
+    },
+    {
+      "id": "tech-03",
+      "name": "Automaton",
+      "description": "Assemble microchips and metals into advanced androids.",
+      "chapterId": "ch-tech",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-tech",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "metal",
+          "count": 1
+        },
+        {
+          "wordId": "bot",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-robot",
+          "inputs": [
+            "metal",
+            "bot"
+          ],
+          "output": "robot",
+          "kind": "compound"
+        },
+        {
+          "id": "r-android",
+          "inputs": [
+            "chip",
+            "robot"
+          ],
+          "output": "android",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "robot",
+          "isRequired": true
+        },
+        {
+          "wordId": "android",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Metal forms the robot body, upgraded with silicon chips.",
+          "targetWordId": "robot"
+        }
+      ]
     }
   ],
   "freeDiscovery": {

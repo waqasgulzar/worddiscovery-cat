@@ -1,11 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "minAppVersion": "1.0.0",
-  "updatedAt": "2026-11-26T00:00:00Z",
+  "updatedAt": "2026-11-26T18:15:00Z",
   "packUrl": "v1/pack.json",
-  "totalLevels": 17,
-  "totalChapters": 5,
-  "totalWords": 59,
-  "totalFreeRecipes": 25,
-  "description": "Word Discovery Official Content Catalog v1"
+  "totalLevels": 32,
+  "totalChapters": 10,
+  "totalWords": 121,
+  "totalFreeRecipes": 2,
+  "description": "Word Discovery Expansion Pack v2 (10 Chapters, 32 Levels)"
 }
