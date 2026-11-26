@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "words": [
     {
       "id": "sun",
@@ -730,74 +730,32 @@
   ],
   "chapters": [
     {
-      "id": "ch-garden",
-      "name": "Sunny Garden",
-      "description": "Simple compound words to get you started.",
+      "id": "ch-earth",
+      "name": "Earth & Nature",
+      "description": "Sunny gardens, lush forests, and golden desert dunes.",
       "order": 1,
-      "accentColor": "#F5A623"
+      "accentColor": "#2D6A4F"
     },
     {
-      "id": "ch-sky",
-      "name": "Sky & Season",
-      "description": "Chains, opposites and category rules.",
+      "id": "ch-elements",
+      "name": "Elements & Sky",
+      "description": "Atmospheric storms, glacial peaks, and ocean depths.",
       "order": 2,
       "accentColor": "#4C8DF6"
     },
     {
-      "id": "ch-ocean",
-      "name": "Ocean & Sea",
-      "description": "Tides, marine life and coastal discoveries.",
+      "id": "ch-craft",
+      "name": "Civilization & Craft",
+      "description": "Cozy kitchens, delicious feasts, and ancient fortresses.",
       "order": 3,
-      "accentColor": "#00B4D8"
-    },
-    {
-      "id": "ch-space",
-      "name": "Cosmic Voyage",
-      "description": "Reach for the stars and celestial bodies.",
-      "order": 4,
-      "accentColor": "#7209B7"
-    },
-    {
-      "id": "ch-forest",
-      "name": "Mystic Woods",
-      "description": "Shelters, flora and woodland secrets.",
-      "order": 5,
-      "accentColor": "#2D6A4F"
-    },
-    {
-      "id": "ch-desert",
-      "name": "Desert Oasis",
-      "description": "Sands, dunes, mirages and ancient wonders.",
-      "order": 6,
-      "accentColor": "#E76F51"
-    },
-    {
-      "id": "ch-kitchen",
-      "name": "Cozy Kitchen",
-      "description": "Culinary delights, beverages and baked treats.",
-      "order": 7,
       "accentColor": "#F4A261"
     },
     {
-      "id": "ch-frozen",
-      "name": "Frozen Peak",
-      "description": "Glaciers, blizzards and frostbitten heights.",
-      "order": 8,
-      "accentColor": "#90E0EF"
-    },
-    {
-      "id": "ch-kingdom",
-      "name": "Ancient Kingdom",
-      "description": "Fortresses, royalty and chivalrous knights.",
-      "order": 9,
-      "accentColor": "#D4A373"
-    },
-    {
-      "id": "ch-tech",
-      "name": "Tech Frontier",
-      "description": "Networks, lasers, algorithms and robotics.",
-      "order": 10,
-      "accentColor": "#06D6A0"
+      "id": "ch-cosmos",
+      "name": "Frontiers & Cosmos",
+      "description": "Stellar voyages, laser networks, and robotics.",
+      "order": 4,
+      "accentColor": "#7209B7"
     }
   ],
   "levels": [
@@ -805,7 +763,7 @@
       "id": "garden-01",
       "name": "First Bloom",
       "description": "Join two words to make a new one.",
-      "chapterId": "ch-garden",
+      "chapterId": "ch-earth",
       "order": 1,
       "difficulty": "tutorial",
       "metadata": {
@@ -859,7 +817,7 @@
       "id": "garden-02",
       "name": "After the Rain",
       "description": "Some words need a surprising partner.",
-      "chapterId": "ch-garden",
+      "chapterId": "ch-earth",
       "order": 2,
       "difficulty": "easy",
       "metadata": {
@@ -920,7 +878,7 @@
       "id": "garden-03",
       "name": "Garden Wonders",
       "description": "Three discoveries, no competition for cards.",
-      "chapterId": "ch-garden",
+      "chapterId": "ch-earth",
       "order": 3,
       "difficulty": "easy",
       "metadata": {
@@ -1024,7 +982,7 @@
       "id": "garden-04",
       "name": "Grow a Plant",
       "description": "Three words can combine at once - and spare cards matter.",
-      "chapterId": "ch-garden",
+      "chapterId": "ch-earth",
       "order": 4,
       "difficulty": "medium",
       "metadata": {
@@ -1110,10 +1068,431 @@
       "tutorialText": "Water and a seed grow into a plant! Add sun for extra radiance."
     },
     {
+      "id": "forest-01",
+      "name": "Hideaway",
+      "description": "A cosy shelter perched high in the branches.",
+      "chapterId": "ch-earth",
+      "order": 5,
+      "difficulty": "easy",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "tree",
+          "count": 1
+        },
+        {
+          "wordId": "house",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-treehouse",
+          "inputs": [
+            "tree",
+            "house"
+          ],
+          "output": "treehouse",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "treehouse",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 1,
+      "reward": {
+        "xp": 40,
+        "coins": 20,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "A cozy wooden shelter perched high up in the branches.",
+          "targetWordId": "treehouse"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "forest-02",
+      "name": "Night in the Woods",
+      "description": "Warm embers and glowing beetles in the dark.",
+      "chapterId": "ch-earth",
+      "order": 6,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "fire",
+          "count": 2
+        },
+        {
+          "wordId": "camp",
+          "count": 1
+        },
+        {
+          "wordId": "fly",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-campfire",
+          "inputs": [
+            "camp",
+            "fire"
+          ],
+          "output": "campfire",
+          "kind": "compound"
+        },
+        {
+          "id": "r-firefly",
+          "inputs": [
+            "fire",
+            "fly"
+          ],
+          "output": "firefly",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "campfire",
+          "isRequired": true
+        },
+        {
+          "wordId": "firefly",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 45,
+        "coins": 25,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "A warm gathering flame built in the wild outdoors.",
+          "targetWordId": "campfire"
+        },
+        {
+          "text": "A tiny glowing insect that lights up the dark woods.",
+          "targetWordId": "firefly"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "forest-03",
+      "name": "Ancient Canopy",
+      "description": "Vast green expanses and tree dwellings.",
+      "chapterId": "ch-earth",
+      "order": 7,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "",
+        "version": 1,
+        "tags": []
+      },
+      "initialWords": [
+        {
+          "wordId": "wood",
+          "count": 1
+        },
+        {
+          "wordId": "land",
+          "count": 1
+        },
+        {
+          "wordId": "tree",
+          "count": 1
+        },
+        {
+          "wordId": "house",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-woodland",
+          "inputs": [
+            "wood",
+            "land"
+          ],
+          "output": "woodland",
+          "kind": "compound"
+        },
+        {
+          "id": "r-treehouse",
+          "inputs": [
+            "tree",
+            "house"
+          ],
+          "output": "treehouse",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "woodland",
+          "isRequired": true
+        },
+        {
+          "wordId": "treehouse",
+          "isRequired": true
+        }
+      ],
+      "maxStars": 3,
+      "parMoves": 2,
+      "reward": {
+        "xp": 50,
+        "coins": 30,
+        "bonusCoinsPerOptional": 5
+      },
+      "hints": [
+        {
+          "text": "A vast natural landscape blanketed with trees.",
+          "targetWordId": "woodland"
+        },
+        {
+          "text": "A secret elevated hideaway among the leaves.",
+          "targetWordId": "treehouse"
+        }
+      ],
+      "tutorialText": ""
+    },
+    {
+      "id": "desert-01",
+      "name": "Golden Dunes",
+      "description": "Shape the desert dunes and hot desert glass.",
+      "chapterId": "ch-earth",
+      "order": 8,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-desert",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "sand",
+          "count": 2
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-dune",
+          "inputs": [
+            "sand",
+            "wind"
+          ],
+          "output": "dune",
+          "kind": "compound"
+        },
+        {
+          "id": "r-glass",
+          "inputs": [
+            "sand",
+            "sun"
+          ],
+          "output": "glass",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "dune",
+          "isRequired": true
+        },
+        {
+          "wordId": "glass",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Wind shapes sand dunes, while sunlight warms the grains.",
+          "targetWordId": "dune"
+        }
+      ]
+    },
+    {
+      "id": "desert-02",
+      "name": "Desert Mirage",
+      "description": "Harness intense desert heat to produce mirage and storms.",
+      "chapterId": "ch-earth",
+      "order": 9,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-desert",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "heat",
+          "count": 2
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-mirage",
+          "inputs": [
+            "sun",
+            "heat"
+          ],
+          "output": "mirage",
+          "kind": "compound"
+        },
+        {
+          "id": "r-sandstorm",
+          "inputs": [
+            "wind",
+            "heat"
+          ],
+          "output": "sandstorm",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "mirage",
+          "isRequired": true
+        },
+        {
+          "wordId": "sandstorm",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Heat against sun creates a mirage, and with wind stirs a sandstorm.",
+          "targetWordId": "mirage"
+        }
+      ]
+    },
+    {
+      "id": "desert-03",
+      "name": "Oasis Springs",
+      "description": "Find water in the sands to grow an oasis.",
+      "chapterId": "ch-earth",
+      "order": 10,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-desert",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "palm",
+          "count": 1
+        },
+        {
+          "wordId": "water",
+          "count": 2
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-oasis",
+          "inputs": [
+            "palm",
+            "water"
+          ],
+          "output": "oasis",
+          "kind": "compound"
+        },
+        {
+          "id": "r-mud",
+          "inputs": [
+            "water",
+            "sand"
+          ],
+          "output": "mud",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "oasis",
+          "isRequired": true
+        },
+        {
+          "wordId": "mud",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Water sustains palms and softens sand into mud.",
+          "targetWordId": "oasis"
+        }
+      ]
+    },
+    {
       "id": "sky-01",
       "name": "Two Ways to Shine",
       "description": "This level has more than one valid solution.",
-      "chapterId": "ch-sky",
+      "chapterId": "ch-elements",
       "order": 1,
       "difficulty": "easy",
       "metadata": {
@@ -1180,7 +1559,7 @@
       "id": "sky-02",
       "name": "Winter Play",
       "description": "A two-step chain with a spare snow for a bonus.",
-      "chapterId": "ch-sky",
+      "chapterId": "ch-elements",
       "order": 2,
       "difficulty": "medium",
       "metadata": {
@@ -1268,7 +1647,7 @@
       "id": "sky-03",
       "name": "Opposites Attract",
       "description": "Opposites and in-betweens.",
-      "chapterId": "ch-sky",
+      "chapterId": "ch-elements",
       "order": 3,
       "difficulty": "medium",
       "metadata": {
@@ -1347,7 +1726,7 @@
       "id": "sky-04",
       "name": "Brewing Storm",
       "description": "Category rules: any two weather words make a storm.",
-      "chapterId": "ch-sky",
+      "chapterId": "ch-elements",
       "order": 4,
       "difficulty": "expert",
       "metadata": {
@@ -1426,8 +1805,8 @@
       "id": "ocean-01",
       "name": "Shore Treasures",
       "description": "Explore the shoreline for wonders left by the tide.",
-      "chapterId": "ch-ocean",
-      "order": 1,
+      "chapterId": "ch-elements",
+      "order": 5,
       "difficulty": "easy",
       "metadata": {
         "author": "",
@@ -1505,8 +1884,8 @@
       "id": "ocean-02",
       "name": "Creatures of the Deep",
       "description": "Find curious animals swimming in the blue.",
-      "chapterId": "ch-ocean",
-      "order": 2,
+      "chapterId": "ch-elements",
+      "order": 6,
       "difficulty": "easy",
       "metadata": {
         "author": "",
@@ -1580,8 +1959,8 @@
       "id": "ocean-03",
       "name": "Sandy Castles",
       "description": "Build along the seashore before the tide comes in.",
-      "chapterId": "ch-ocean",
-      "order": 3,
+      "chapterId": "ch-elements",
+      "order": 7,
       "difficulty": "medium",
       "metadata": {
         "author": "",
@@ -1656,10 +2035,649 @@
       "tutorialText": ""
     },
     {
+      "id": "frozen-01",
+      "name": "Frostbite Valley",
+      "description": "Endure the icy chill of the freezing canyon.",
+      "chapterId": "ch-elements",
+      "order": 8,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-frozen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "frost",
+          "count": 2
+        },
+        {
+          "wordId": "bite",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-frostbite",
+          "inputs": [
+            "frost",
+            "bite"
+          ],
+          "output": "frostbite",
+          "kind": "compound"
+        },
+        {
+          "id": "r-icicle",
+          "inputs": [
+            "ice",
+            "frost"
+          ],
+          "output": "icicle",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "frostbite",
+          "isRequired": true
+        },
+        {
+          "wordId": "icicle",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Frost bites deeply and crystallizes ice.",
+          "targetWordId": "frostbite"
+        }
+      ]
+    },
+    {
+      "id": "frozen-02",
+      "name": "Glacier Watch",
+      "description": "Carve massive icebergs amidst raging blizzards.",
+      "chapterId": "ch-elements",
+      "order": 9,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-frozen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "ice",
+          "count": 2
+        },
+        {
+          "wordId": "berg",
+          "count": 1
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-iceberg",
+          "inputs": [
+            "ice",
+            "berg"
+          ],
+          "output": "iceberg",
+          "kind": "compound"
+        },
+        {
+          "id": "r-blizzard",
+          "inputs": [
+            "ice",
+            "wind"
+          ],
+          "output": "blizzard",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "iceberg",
+          "isRequired": true
+        },
+        {
+          "wordId": "blizzard",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Ice combines with towering bergs and howling winds.",
+          "targetWordId": "iceberg"
+        }
+      ]
+    },
+    {
+      "id": "frozen-03",
+      "name": "Snow Crown",
+      "description": "Conquer the snow-capped summit.",
+      "chapterId": "ch-elements",
+      "order": 10,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-frozen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "snow",
+          "count": 2
+        },
+        {
+          "wordId": "peak",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-snowpeak",
+          "inputs": [
+            "snow",
+            "peak"
+          ],
+          "output": "snowpeak",
+          "kind": "compound"
+        },
+        {
+          "id": "r-melt",
+          "inputs": [
+            "snow",
+            "sun"
+          ],
+          "output": "melt",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "snowpeak",
+          "isRequired": true
+        },
+        {
+          "wordId": "melt",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Snow crowns high peaks while sunlight melts the drifts.",
+          "targetWordId": "snowpeak"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-01",
+      "name": "Morning Feast",
+      "description": "Cook delicious pancakes and fresh breakfast omelet.",
+      "chapterId": "ch-craft",
+      "order": 1,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kitchen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "pan",
+          "count": 2
+        },
+        {
+          "wordId": "cake",
+          "count": 1
+        },
+        {
+          "wordId": "egg",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-pancake",
+          "inputs": [
+            "pan",
+            "cake"
+          ],
+          "output": "pancake",
+          "kind": "compound"
+        },
+        {
+          "id": "r-omelet",
+          "inputs": [
+            "egg",
+            "pan"
+          ],
+          "output": "omelet",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "pancake",
+          "isRequired": true
+        },
+        {
+          "wordId": "omelet",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "The pan cooks both cake batter and beaten eggs.",
+          "targetWordId": "pancake"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-02",
+      "name": "Sweet Chill",
+      "description": "Blend fruits and dairy into refreshing shakes.",
+      "chapterId": "ch-craft",
+      "order": 2,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kitchen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "milk",
+          "count": 2
+        },
+        {
+          "wordId": "shake",
+          "count": 1
+        },
+        {
+          "wordId": "berry",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-milkshake",
+          "inputs": [
+            "milk",
+            "shake"
+          ],
+          "output": "milkshake",
+          "kind": "compound"
+        },
+        {
+          "id": "r-smoothie",
+          "inputs": [
+            "milk",
+            "berry"
+          ],
+          "output": "smoothie",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "milkshake",
+          "isRequired": true
+        },
+        {
+          "wordId": "smoothie",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Milk forms the base for both delicious cold drinks.",
+          "targetWordId": "milkshake"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-03",
+      "name": "Tea Time",
+      "description": "Craft fine pots and cups for afternoon tea.",
+      "chapterId": "ch-craft",
+      "order": 3,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kitchen",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "tea",
+          "count": 2
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "cup",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-teapot",
+          "inputs": [
+            "tea",
+            "pot"
+          ],
+          "output": "teapot",
+          "kind": "compound"
+        },
+        {
+          "id": "r-teacup",
+          "inputs": [
+            "tea",
+            "cup"
+          ],
+          "output": "teacup",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "teapot",
+          "isRequired": true
+        },
+        {
+          "wordId": "teacup",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Pair tea with pot and cup for a perfect serving.",
+          "targetWordId": "teapot"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-01",
+      "name": "Castle Gate",
+      "description": "Build imposing stone castles and heavy fortress walls.",
+      "chapterId": "ch-craft",
+      "order": 4,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kingdom",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "wall",
+          "count": 1
+        },
+        {
+          "wordId": "gate",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-castle",
+          "inputs": [
+            "stone",
+            "wall"
+          ],
+          "output": "castle",
+          "kind": "compound"
+        },
+        {
+          "id": "r-fortress",
+          "inputs": [
+            "castle",
+            "gate"
+          ],
+          "output": "fortress",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "castle",
+          "isRequired": true
+        },
+        {
+          "wordId": "fortress",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Stone walls rise into a castle, fortified by strong gates.",
+          "targetWordId": "castle"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-02",
+      "name": "Royal Throne",
+      "description": "Craft regal crowns and timeless jewelry.",
+      "chapterId": "ch-craft",
+      "order": 5,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kingdom",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "gold",
+          "count": 2
+        },
+        {
+          "wordId": "crown",
+          "count": 1
+        },
+        {
+          "wordId": "ring",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-royalty",
+          "inputs": [
+            "gold",
+            "crown"
+          ],
+          "output": "royalty",
+          "kind": "compound"
+        },
+        {
+          "id": "r-jewelry",
+          "inputs": [
+            "gold",
+            "ring"
+          ],
+          "output": "jewelry",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "royalty",
+          "isRequired": true
+        },
+        {
+          "wordId": "jewelry",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Pure gold adorns both royal crowns and precious rings.",
+          "targetWordId": "royalty"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-03",
+      "name": "Knight Guard",
+      "description": "Equip brave warriors with swords and heavy armor.",
+      "chapterId": "ch-craft",
+      "order": 6,
+      "difficulty": "medium",
+      "metadata": {
+        "author": "Word Discovery AI",
+        "tags": [
+          "ch-kingdom",
+          "expansion"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "rewards": {
+        "xp": 80,
+        "coins": 30
+      },
+      "initialWords": [
+        {
+          "wordId": "iron",
+          "count": 2
+        },
+        {
+          "wordId": "sword",
+          "count": 1
+        },
+        {
+          "wordId": "shield",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-knight",
+          "inputs": [
+            "iron",
+            "sword"
+          ],
+          "output": "knight",
+          "kind": "compound"
+        },
+        {
+          "id": "r-armor",
+          "inputs": [
+            "iron",
+            "shield"
+          ],
+          "output": "armor",
+          "kind": "compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "knight",
+          "isRequired": true
+        },
+        {
+          "wordId": "armor",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Iron forges a knight's weapon and protective armor.",
+          "targetWordId": "knight"
+        }
+      ]
+    },
+    {
       "id": "space-01",
       "name": "Moonlit Night",
       "description": "The calm silver radiance of our lunar companion.",
-      "chapterId": "ch-space",
+      "chapterId": "ch-cosmos",
       "order": 1,
       "difficulty": "easy",
       "metadata": {
@@ -1717,7 +2735,7 @@
       "id": "space-02",
       "name": "Stellar Wonders",
       "description": "Lights from above that brighten night and day.",
-      "chapterId": "ch-space",
+      "chapterId": "ch-cosmos",
       "order": 2,
       "difficulty": "easy",
       "metadata": {
@@ -1796,7 +2814,7 @@
       "id": "space-03",
       "name": "Cosmic Explorer",
       "description": "Suit up to venture across the void.",
-      "chapterId": "ch-space",
+      "chapterId": "ch-cosmos",
       "order": 3,
       "difficulty": "medium",
       "metadata": {
@@ -1872,1071 +2890,11 @@
       "tutorialText": ""
     },
     {
-      "id": "forest-01",
-      "name": "Hideaway",
-      "description": "A cosy shelter perched high in the branches.",
-      "chapterId": "ch-forest",
-      "order": 1,
-      "difficulty": "easy",
-      "metadata": {
-        "author": "",
-        "version": 1,
-        "tags": []
-      },
-      "initialWords": [
-        {
-          "wordId": "tree",
-          "count": 1
-        },
-        {
-          "wordId": "house",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-treehouse",
-          "inputs": [
-            "tree",
-            "house"
-          ],
-          "output": "treehouse",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "treehouse",
-          "isRequired": true
-        }
-      ],
-      "maxStars": 3,
-      "parMoves": 1,
-      "reward": {
-        "xp": 40,
-        "coins": 20,
-        "bonusCoinsPerOptional": 5
-      },
-      "hints": [
-        {
-          "text": "A cozy wooden shelter perched high up in the branches.",
-          "targetWordId": "treehouse"
-        }
-      ],
-      "tutorialText": ""
-    },
-    {
-      "id": "forest-02",
-      "name": "Night in the Woods",
-      "description": "Warm embers and glowing beetles in the dark.",
-      "chapterId": "ch-forest",
-      "order": 2,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "",
-        "version": 1,
-        "tags": []
-      },
-      "initialWords": [
-        {
-          "wordId": "fire",
-          "count": 2
-        },
-        {
-          "wordId": "camp",
-          "count": 1
-        },
-        {
-          "wordId": "fly",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-campfire",
-          "inputs": [
-            "camp",
-            "fire"
-          ],
-          "output": "campfire",
-          "kind": "compound"
-        },
-        {
-          "id": "r-firefly",
-          "inputs": [
-            "fire",
-            "fly"
-          ],
-          "output": "firefly",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "campfire",
-          "isRequired": true
-        },
-        {
-          "wordId": "firefly",
-          "isRequired": true
-        }
-      ],
-      "maxStars": 3,
-      "parMoves": 2,
-      "reward": {
-        "xp": 45,
-        "coins": 25,
-        "bonusCoinsPerOptional": 5
-      },
-      "hints": [
-        {
-          "text": "A warm gathering flame built in the wild outdoors.",
-          "targetWordId": "campfire"
-        },
-        {
-          "text": "A tiny glowing insect that lights up the dark woods.",
-          "targetWordId": "firefly"
-        }
-      ],
-      "tutorialText": ""
-    },
-    {
-      "id": "forest-03",
-      "name": "Ancient Canopy",
-      "description": "Vast green expanses and tree dwellings.",
-      "chapterId": "ch-forest",
-      "order": 3,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "",
-        "version": 1,
-        "tags": []
-      },
-      "initialWords": [
-        {
-          "wordId": "wood",
-          "count": 1
-        },
-        {
-          "wordId": "land",
-          "count": 1
-        },
-        {
-          "wordId": "tree",
-          "count": 1
-        },
-        {
-          "wordId": "house",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-woodland",
-          "inputs": [
-            "wood",
-            "land"
-          ],
-          "output": "woodland",
-          "kind": "compound"
-        },
-        {
-          "id": "r-treehouse",
-          "inputs": [
-            "tree",
-            "house"
-          ],
-          "output": "treehouse",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "woodland",
-          "isRequired": true
-        },
-        {
-          "wordId": "treehouse",
-          "isRequired": true
-        }
-      ],
-      "maxStars": 3,
-      "parMoves": 2,
-      "reward": {
-        "xp": 50,
-        "coins": 30,
-        "bonusCoinsPerOptional": 5
-      },
-      "hints": [
-        {
-          "text": "A vast natural landscape blanketed with trees.",
-          "targetWordId": "woodland"
-        },
-        {
-          "text": "A secret elevated hideaway among the leaves.",
-          "targetWordId": "treehouse"
-        }
-      ],
-      "tutorialText": ""
-    },
-    {
-      "id": "desert-01",
-      "name": "Golden Dunes",
-      "description": "Shape the desert dunes and hot desert glass.",
-      "chapterId": "ch-desert",
-      "order": 1,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-desert",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "sand",
-          "count": 2
-        },
-        {
-          "wordId": "wind",
-          "count": 1
-        },
-        {
-          "wordId": "sun",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-dune",
-          "inputs": [
-            "sand",
-            "wind"
-          ],
-          "output": "dune",
-          "kind": "compound"
-        },
-        {
-          "id": "r-glass",
-          "inputs": [
-            "sand",
-            "sun"
-          ],
-          "output": "glass",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "dune",
-          "isRequired": true
-        },
-        {
-          "wordId": "glass",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Wind shapes sand dunes, while sunlight warms the grains.",
-          "targetWordId": "dune"
-        }
-      ]
-    },
-    {
-      "id": "desert-02",
-      "name": "Desert Mirage",
-      "description": "Harness intense desert heat to produce mirage and storms.",
-      "chapterId": "ch-desert",
-      "order": 2,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-desert",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "sun",
-          "count": 1
-        },
-        {
-          "wordId": "heat",
-          "count": 2
-        },
-        {
-          "wordId": "wind",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-mirage",
-          "inputs": [
-            "sun",
-            "heat"
-          ],
-          "output": "mirage",
-          "kind": "compound"
-        },
-        {
-          "id": "r-sandstorm",
-          "inputs": [
-            "wind",
-            "heat"
-          ],
-          "output": "sandstorm",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "mirage",
-          "isRequired": true
-        },
-        {
-          "wordId": "sandstorm",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Heat against sun creates a mirage, and with wind stirs a sandstorm.",
-          "targetWordId": "mirage"
-        }
-      ]
-    },
-    {
-      "id": "desert-03",
-      "name": "Oasis Springs",
-      "description": "Find water in the sands to grow an oasis.",
-      "chapterId": "ch-desert",
-      "order": 3,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-desert",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "palm",
-          "count": 1
-        },
-        {
-          "wordId": "water",
-          "count": 2
-        },
-        {
-          "wordId": "sand",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-oasis",
-          "inputs": [
-            "palm",
-            "water"
-          ],
-          "output": "oasis",
-          "kind": "compound"
-        },
-        {
-          "id": "r-mud",
-          "inputs": [
-            "water",
-            "sand"
-          ],
-          "output": "mud",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "oasis",
-          "isRequired": true
-        },
-        {
-          "wordId": "mud",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Water sustains palms and softens sand into mud.",
-          "targetWordId": "oasis"
-        }
-      ]
-    },
-    {
-      "id": "kitchen-01",
-      "name": "Morning Feast",
-      "description": "Cook delicious pancakes and fresh breakfast omelet.",
-      "chapterId": "ch-kitchen",
-      "order": 1,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-kitchen",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "pan",
-          "count": 2
-        },
-        {
-          "wordId": "cake",
-          "count": 1
-        },
-        {
-          "wordId": "egg",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-pancake",
-          "inputs": [
-            "pan",
-            "cake"
-          ],
-          "output": "pancake",
-          "kind": "compound"
-        },
-        {
-          "id": "r-omelet",
-          "inputs": [
-            "egg",
-            "pan"
-          ],
-          "output": "omelet",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "pancake",
-          "isRequired": true
-        },
-        {
-          "wordId": "omelet",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "The pan cooks both cake batter and beaten eggs.",
-          "targetWordId": "pancake"
-        }
-      ]
-    },
-    {
-      "id": "kitchen-02",
-      "name": "Sweet Chill",
-      "description": "Blend fruits and dairy into refreshing shakes.",
-      "chapterId": "ch-kitchen",
-      "order": 2,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-kitchen",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "milk",
-          "count": 2
-        },
-        {
-          "wordId": "shake",
-          "count": 1
-        },
-        {
-          "wordId": "berry",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-milkshake",
-          "inputs": [
-            "milk",
-            "shake"
-          ],
-          "output": "milkshake",
-          "kind": "compound"
-        },
-        {
-          "id": "r-smoothie",
-          "inputs": [
-            "milk",
-            "berry"
-          ],
-          "output": "smoothie",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "milkshake",
-          "isRequired": true
-        },
-        {
-          "wordId": "smoothie",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Milk forms the base for both delicious cold drinks.",
-          "targetWordId": "milkshake"
-        }
-      ]
-    },
-    {
-      "id": "kitchen-03",
-      "name": "Tea Time",
-      "description": "Craft fine pots and cups for afternoon tea.",
-      "chapterId": "ch-kitchen",
-      "order": 3,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-kitchen",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "tea",
-          "count": 2
-        },
-        {
-          "wordId": "pot",
-          "count": 1
-        },
-        {
-          "wordId": "cup",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-teapot",
-          "inputs": [
-            "tea",
-            "pot"
-          ],
-          "output": "teapot",
-          "kind": "compound"
-        },
-        {
-          "id": "r-teacup",
-          "inputs": [
-            "tea",
-            "cup"
-          ],
-          "output": "teacup",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "teapot",
-          "isRequired": true
-        },
-        {
-          "wordId": "teacup",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Pair tea with pot and cup for a perfect serving.",
-          "targetWordId": "teapot"
-        }
-      ]
-    },
-    {
-      "id": "frozen-01",
-      "name": "Frostbite Valley",
-      "description": "Endure the icy chill of the freezing canyon.",
-      "chapterId": "ch-frozen",
-      "order": 1,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-frozen",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "frost",
-          "count": 2
-        },
-        {
-          "wordId": "bite",
-          "count": 1
-        },
-        {
-          "wordId": "ice",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-frostbite",
-          "inputs": [
-            "frost",
-            "bite"
-          ],
-          "output": "frostbite",
-          "kind": "compound"
-        },
-        {
-          "id": "r-icicle",
-          "inputs": [
-            "ice",
-            "frost"
-          ],
-          "output": "icicle",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "frostbite",
-          "isRequired": true
-        },
-        {
-          "wordId": "icicle",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Frost bites deeply and crystallizes ice.",
-          "targetWordId": "frostbite"
-        }
-      ]
-    },
-    {
-      "id": "frozen-02",
-      "name": "Glacier Watch",
-      "description": "Carve massive icebergs amidst raging blizzards.",
-      "chapterId": "ch-frozen",
-      "order": 2,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-frozen",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "ice",
-          "count": 2
-        },
-        {
-          "wordId": "berg",
-          "count": 1
-        },
-        {
-          "wordId": "wind",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-iceberg",
-          "inputs": [
-            "ice",
-            "berg"
-          ],
-          "output": "iceberg",
-          "kind": "compound"
-        },
-        {
-          "id": "r-blizzard",
-          "inputs": [
-            "ice",
-            "wind"
-          ],
-          "output": "blizzard",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "iceberg",
-          "isRequired": true
-        },
-        {
-          "wordId": "blizzard",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Ice combines with towering bergs and howling winds.",
-          "targetWordId": "iceberg"
-        }
-      ]
-    },
-    {
-      "id": "frozen-03",
-      "name": "Snow Crown",
-      "description": "Conquer the snow-capped summit.",
-      "chapterId": "ch-frozen",
-      "order": 3,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-frozen",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "snow",
-          "count": 2
-        },
-        {
-          "wordId": "peak",
-          "count": 1
-        },
-        {
-          "wordId": "sun",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-snowpeak",
-          "inputs": [
-            "snow",
-            "peak"
-          ],
-          "output": "snowpeak",
-          "kind": "compound"
-        },
-        {
-          "id": "r-melt",
-          "inputs": [
-            "snow",
-            "sun"
-          ],
-          "output": "melt",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "snowpeak",
-          "isRequired": true
-        },
-        {
-          "wordId": "melt",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Snow crowns high peaks while sunlight melts the drifts.",
-          "targetWordId": "snowpeak"
-        }
-      ]
-    },
-    {
-      "id": "kingdom-01",
-      "name": "Castle Gate",
-      "description": "Build imposing stone castles and heavy fortress walls.",
-      "chapterId": "ch-kingdom",
-      "order": 1,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-kingdom",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "stone",
-          "count": 1
-        },
-        {
-          "wordId": "wall",
-          "count": 1
-        },
-        {
-          "wordId": "gate",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-castle",
-          "inputs": [
-            "stone",
-            "wall"
-          ],
-          "output": "castle",
-          "kind": "compound"
-        },
-        {
-          "id": "r-fortress",
-          "inputs": [
-            "castle",
-            "gate"
-          ],
-          "output": "fortress",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "castle",
-          "isRequired": true
-        },
-        {
-          "wordId": "fortress",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Stone walls rise into a castle, fortified by strong gates.",
-          "targetWordId": "castle"
-        }
-      ]
-    },
-    {
-      "id": "kingdom-02",
-      "name": "Royal Throne",
-      "description": "Craft regal crowns and timeless jewelry.",
-      "chapterId": "ch-kingdom",
-      "order": 2,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-kingdom",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "gold",
-          "count": 2
-        },
-        {
-          "wordId": "crown",
-          "count": 1
-        },
-        {
-          "wordId": "ring",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-royalty",
-          "inputs": [
-            "gold",
-            "crown"
-          ],
-          "output": "royalty",
-          "kind": "compound"
-        },
-        {
-          "id": "r-jewelry",
-          "inputs": [
-            "gold",
-            "ring"
-          ],
-          "output": "jewelry",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "royalty",
-          "isRequired": true
-        },
-        {
-          "wordId": "jewelry",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Pure gold adorns both royal crowns and precious rings.",
-          "targetWordId": "royalty"
-        }
-      ]
-    },
-    {
-      "id": "kingdom-03",
-      "name": "Knight Guard",
-      "description": "Equip brave warriors with swords and heavy armor.",
-      "chapterId": "ch-kingdom",
-      "order": 3,
-      "difficulty": "medium",
-      "metadata": {
-        "author": "Word Discovery AI",
-        "tags": [
-          "ch-kingdom",
-          "expansion"
-        ]
-      },
-      "parMoves": 2,
-      "maxStars": 3,
-      "rewards": {
-        "xp": 80,
-        "coins": 30
-      },
-      "initialWords": [
-        {
-          "wordId": "iron",
-          "count": 2
-        },
-        {
-          "wordId": "sword",
-          "count": 1
-        },
-        {
-          "wordId": "shield",
-          "count": 1
-        }
-      ],
-      "recipes": [
-        {
-          "id": "r-knight",
-          "inputs": [
-            "iron",
-            "sword"
-          ],
-          "output": "knight",
-          "kind": "compound"
-        },
-        {
-          "id": "r-armor",
-          "inputs": [
-            "iron",
-            "shield"
-          ],
-          "output": "armor",
-          "kind": "compound"
-        }
-      ],
-      "objectives": [
-        {
-          "wordId": "knight",
-          "isRequired": true
-        },
-        {
-          "wordId": "armor",
-          "isRequired": true
-        }
-      ],
-      "hints": [
-        {
-          "text": "Iron forges a knight's weapon and protective armor.",
-          "targetWordId": "knight"
-        }
-      ]
-    },
-    {
       "id": "tech-01",
       "name": "Digital Grid",
       "description": "Weave cables and code into the modern web.",
-      "chapterId": "ch-tech",
-      "order": 1,
+      "chapterId": "ch-cosmos",
+      "order": 4,
       "difficulty": "medium",
       "metadata": {
         "author": "Word Discovery AI",
@@ -3006,8 +2964,8 @@
       "id": "tech-02",
       "name": "Laser Core",
       "description": "Focus pure light into lasers and holographic projections.",
-      "chapterId": "ch-tech",
-      "order": 2,
+      "chapterId": "ch-cosmos",
+      "order": 5,
       "difficulty": "medium",
       "metadata": {
         "author": "Word Discovery AI",
@@ -3077,8 +3035,8 @@
       "id": "tech-03",
       "name": "Automaton",
       "description": "Assemble microchips and metals into advanced androids.",
-      "chapterId": "ch-tech",
-      "order": 3,
+      "chapterId": "ch-cosmos",
+      "order": 6,
       "difficulty": "medium",
       "metadata": {
         "author": "Word Discovery AI",
