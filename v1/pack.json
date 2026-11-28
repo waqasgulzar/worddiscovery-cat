@@ -1,971 +1,1727 @@
 {
-  "schemaVersion": 5,
+  "schemaVersion": 6,
   "words": [
     {
       "id": "sun",
       "text": "Sun",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The star at the centre of our solar system and the source of daylight."
     },
     {
       "id": "flower",
       "text": "Flower",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The colourful, often fragrant part of a plant."
     },
     {
       "id": "sunflower",
       "text": "Sunflower",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A tall plant with a large golden flower head that follows the sun."
     },
     {
       "id": "rain",
       "text": "Rain",
-      "category": "weather",
+      "category": "Weather",
       "definition": "Water falling from clouds in drops."
     },
     {
       "id": "bow",
       "text": "Bow",
-      "category": "object",
+      "category": "Object",
       "definition": "A curved arc or loop, like the shape in a rainbow."
     },
     {
       "id": "rainbow",
       "text": "Rainbow",
-      "category": "nature",
+      "category": "Nature",
       "definition": "An arc of colours that appears when sunlight meets raindrops."
     },
     {
       "id": "butter",
       "text": "Butter",
-      "category": "food",
+      "category": "Food",
       "definition": "A soft golden spread made by churning cream."
     },
     {
       "id": "fly",
       "text": "Fly",
-      "category": "animal",
+      "category": "Animal",
       "definition": "A small flying insect."
     },
     {
       "id": "butterfly",
       "text": "Butterfly",
-      "category": "animal",
+      "category": "Animal",
       "definition": "An insect with large, colourful wings."
     },
     {
       "id": "water",
       "text": "Water",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The clear liquid that plants, animals and people need to live."
     },
     {
       "id": "seed",
       "text": "Seed",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The small part of a plant that can grow into a new plant."
     },
     {
       "id": "plant",
       "text": "Plant",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A living thing that grows in soil and makes food from sunlight."
     },
     {
       "id": "light",
       "text": "Light",
-      "category": "object",
+      "category": "Object",
       "definition": "Brightness that lets us see."
     },
     {
       "id": "day",
       "text": "Day",
-      "category": "time",
+      "category": "Time",
       "definition": "The time between sunrise and sunset."
     },
     {
       "id": "daylight",
       "text": "Daylight",
-      "category": "time",
+      "category": "Time",
       "definition": "The natural light of the day."
     },
     {
       "id": "night",
       "text": "Night",
-      "category": "time",
+      "category": "Time",
       "definition": "The dark time between sunset and sunrise."
     },
     {
       "id": "twilight",
       "text": "Twilight",
-      "category": "time",
+      "category": "Time",
       "definition": "The soft light just after sunset or before sunrise."
     },
     {
       "id": "snow",
       "text": "Snow",
-      "category": "weather",
+      "category": "Weather",
       "definition": "Frozen water that falls as soft white flakes."
     },
     {
       "id": "ball",
       "text": "Ball",
-      "category": "object",
+      "category": "Object",
       "definition": "A round object used in games."
     },
     {
       "id": "man",
       "text": "Man",
-      "category": "person",
+      "category": "Person",
       "definition": "An adult male person."
     },
     {
       "id": "fight",
       "text": "Fight",
-      "category": "action",
+      "category": "Action",
       "definition": "A playful or serious contest between people."
     },
     {
       "id": "snowball",
       "text": "Snowball",
-      "category": "object",
+      "category": "Object",
       "definition": "A ball of packed snow."
     },
     {
       "id": "snowman",
       "text": "Snowman",
-      "category": "object",
+      "category": "Object",
       "definition": "A figure of a person built from snow."
     },
     {
       "id": "snowball-fight",
       "text": "Snowball Fight",
-      "category": "action",
+      "category": "Action",
       "definition": "A playful battle where people throw snowballs."
     },
     {
       "id": "wind",
       "text": "Wind",
-      "category": "weather",
+      "category": "Weather",
       "definition": "Air moving across the ground."
     },
     {
       "id": "cloud",
       "text": "Cloud",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A mass of tiny water drops floating in the sky."
     },
     {
       "id": "storm",
       "text": "Storm",
-      "category": "weather",
+      "category": "Weather",
       "definition": "Violent weather with strong wind, rain or snow."
     },
     {
       "id": "hot",
       "text": "Hot",
-      "category": "quality",
+      "category": "Quality",
       "definition": "Having a high temperature."
     },
     {
       "id": "cold",
       "text": "Cold",
-      "category": "quality",
+      "category": "Quality",
       "definition": "Having a low temperature."
     },
     {
       "id": "warm",
       "text": "Warm",
-      "category": "quality",
+      "category": "Quality",
       "definition": "Pleasantly between hot and cold."
     },
     {
       "id": "sea",
       "text": "Sea",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A large body of salt water."
     },
     {
       "id": "shell",
       "text": "Shell",
-      "category": "object",
+      "category": "Object",
       "definition": "The hard outer covering of a sea creature."
     },
     {
       "id": "seashell",
       "text": "Seashell",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A shell of a saltwater mollusc."
     },
     {
       "id": "horse",
       "text": "Horse",
-      "category": "animal",
+      "category": "Animal",
       "definition": "A noble, fast four-legged mammal."
     },
     {
       "id": "seahorse",
       "text": "Seahorse",
-      "category": "animal",
+      "category": "Animal",
       "definition": "A delicate marine fish with a horse-like head."
     },
     {
       "id": "star",
       "text": "Star",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A luminous point in the night sky."
     },
     {
       "id": "fish",
       "text": "Fish",
-      "category": "animal",
+      "category": "Animal",
       "definition": "A cold-blooded animal living in water."
     },
     {
       "id": "starfish",
       "text": "Starfish",
-      "category": "animal",
+      "category": "Animal",
       "definition": "A marine invertebrate with radiating arms."
     },
     {
       "id": "sand",
       "text": "Sand",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Fine loose grains of worn rock."
     },
     {
       "id": "castle",
       "text": "Castle",
-      "category": "object",
+      "category": "Object",
       "definition": "A fortified medieval structure."
     },
     {
       "id": "sandcastle",
       "text": "Sandcastle",
-      "category": "object",
+      "category": "Object",
       "definition": "A model castle built from damp sand."
     },
     {
       "id": "moon",
       "text": "Moon",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The natural satellite that orbits Earth."
     },
     {
       "id": "moonlight",
       "text": "Moonlight",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The soft silver light shed by the moon."
     },
     {
       "id": "shine",
       "text": "Shine",
-      "category": "quality",
+      "category": "Quality",
       "definition": "To give off or reflect bright light."
     },
     {
       "id": "sunshine",
       "text": "Sunshine",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Direct radiant light from the sun."
     },
     {
       "id": "space",
       "text": "Space",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The boundless expanse beyond our atmosphere."
     },
     {
       "id": "suit",
       "text": "Suit",
-      "category": "object",
+      "category": "Object",
       "definition": "Specialized protective clothing."
     },
     {
       "id": "spacesuit",
       "text": "Spacesuit",
-      "category": "object",
+      "category": "Object",
       "definition": "Protective suit for exploring outer space."
     },
     {
       "id": "starlight",
       "text": "Starlight",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Faint glimmering light from distant stars."
     },
     {
       "id": "tree",
       "text": "Tree",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A woody perennial plant with trunk and crown."
     },
     {
       "id": "house",
       "text": "House",
-      "category": "object",
+      "category": "Object",
       "definition": "A dwelling built for living."
     },
     {
       "id": "treehouse",
       "text": "Treehouse",
-      "category": "object",
+      "category": "Object",
       "definition": "A shelter built within the branches of a tree."
     },
     {
       "id": "wood",
       "text": "Wood",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The fibrous hard substance of trees."
     },
     {
       "id": "land",
       "text": "Land",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The solid dry ground of the earth."
     },
     {
       "id": "woodland",
       "text": "Woodland",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Land covered with thick woods and trees."
     },
     {
       "id": "fire",
       "text": "Fire",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Combustion producing heat and flame."
     },
     {
       "id": "camp",
       "text": "Camp",
-      "category": "object",
+      "category": "Object",
       "definition": "A place for temporary outdoor lodging."
     },
     {
       "id": "campfire",
       "text": "Campfire",
-      "category": "object",
+      "category": "Object",
       "definition": "An outdoor fire at a campsite."
     },
     {
       "id": "firefly",
       "text": "Firefly",
-      "category": "animal",
+      "category": "Animal",
       "definition": "A nocturnal beetle that glows in the dark."
     },
     {
       "id": "ice",
       "text": "Ice",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Frozen water, a brittle crystalline solid."
     },
     {
       "id": "gold",
       "text": "Gold",
-      "category": "object",
+      "category": "Object",
       "definition": "A yellow precious metal valued for jewelry and coinage."
     },
     {
       "id": "iron",
       "text": "Iron",
-      "category": "object",
+      "category": "Object",
       "definition": "A strong, hard magnetic silvery-gray metal."
     },
     {
       "id": "metal",
       "text": "Metal",
-      "category": "object",
+      "category": "Object",
       "definition": "A solid material typically hard, shiny, and ductile."
     },
     {
       "id": "dune",
       "text": "Dune",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A mound or ridge of sand formed by the wind."
     },
     {
       "id": "sandstorm",
       "text": "Sandstorm",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A strong wind carrying clouds of sand."
     },
     {
       "id": "heat",
       "text": "Heat",
-      "category": "nature",
+      "category": "Nature",
       "definition": "High temperature or warmth."
     },
     {
       "id": "mirage",
       "text": "Mirage",
-      "category": "nature",
+      "category": "Nature",
       "definition": "An optical illusion caused by atmospheric conditions."
     },
     {
       "id": "glass",
       "text": "Glass",
-      "category": "object",
+      "category": "Object",
       "definition": "A hard, brittle, transparent solid made from melted sand."
     },
     {
       "id": "palm",
       "text": "Palm",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A tropical tree with large fan-shaped leaves."
     },
     {
       "id": "oasis",
       "text": "Oasis",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A fertile spot in a desert where water is found."
     },
     {
       "id": "mud",
       "text": "Mud",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Soft, sticky matter resulting from mixing earth and water."
     },
     {
       "id": "pan",
       "text": "Pan",
-      "category": "object",
+      "category": "Object",
       "definition": "A shallow container used for cooking food."
     },
     {
       "id": "cake",
       "text": "Cake",
-      "category": "food",
+      "category": "Food",
       "definition": "A sweet baked food made from flour and sugar."
     },
     {
       "id": "egg",
       "text": "Egg",
-      "category": "food",
+      "category": "Food",
       "definition": "An oval body produced by birds, widely eaten as food."
     },
     {
       "id": "pancake",
       "text": "Pancake",
-      "category": "food",
+      "category": "Food",
       "definition": "A thin, flat cake of batter fried on both sides."
     },
     {
       "id": "omelet",
       "text": "Omelet",
-      "category": "food",
+      "category": "Food",
       "definition": "A dish of beaten eggs cooked in a frying pan."
     },
     {
       "id": "milk",
       "text": "Milk",
-      "category": "food",
+      "category": "Food",
       "definition": "A nutrient-rich liquid food."
     },
     {
       "id": "shake",
       "text": "Shake",
-      "category": "action",
+      "category": "Action",
       "definition": "Move quickly up and down or back and forth."
     },
     {
       "id": "berry",
       "text": "Berry",
-      "category": "food",
+      "category": "Food",
       "definition": "A small round juicy fruit without a stone."
     },
     {
       "id": "milkshake",
       "text": "Milkshake",
-      "category": "food",
+      "category": "Food",
       "definition": "A cold drink made of milk, ice cream, and flavouring."
     },
     {
       "id": "smoothie",
       "text": "Smoothie",
-      "category": "food",
+      "category": "Food",
       "definition": "A thick, smooth beverage made of blended fruits."
     },
     {
       "id": "tea",
       "text": "Tea",
-      "category": "food",
+      "category": "Food",
       "definition": "A hot drink made by infusing dried crushed leaves in water."
     },
     {
       "id": "pot",
       "text": "Pot",
-      "category": "object",
+      "category": "Object",
       "definition": "A container typically rounded or cylindrical used for cooking."
     },
     {
       "id": "cup",
       "text": "Cup",
-      "category": "object",
+      "category": "Object",
       "definition": "A small bowl-shaped container for drinking from."
     },
     {
       "id": "teapot",
       "text": "Teapot",
-      "category": "object",
+      "category": "Object",
       "definition": "A pot with a handle and spout for brewing tea."
     },
     {
       "id": "teacup",
       "text": "Teacup",
-      "category": "object",
+      "category": "Object",
       "definition": "A cup from which tea is drunk."
     },
     {
       "id": "frost",
       "text": "Frost",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A deposit of small white ice crystals."
     },
     {
       "id": "bite",
       "text": "Bite",
-      "category": "action",
+      "category": "Action",
       "definition": "Use the teeth to cut into or grip something."
     },
     {
       "id": "frostbite",
       "text": "Frostbite",
-      "category": "nature",
+      "category": "Weather",
       "definition": "Injury to body tissues caused by exposure to extreme cold."
     },
     {
       "id": "icicle",
       "text": "Icicle",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A hanging, tapering piece of ice formed by dripping water freezing."
     },
     {
       "id": "berg",
       "text": "Berg",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A large mass of ice or mountain."
     },
     {
       "id": "iceberg",
       "text": "Iceberg",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A large floating mass of ice detached from a glacier."
     },
     {
       "id": "blizzard",
       "text": "Blizzard",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A severe snowstorm with high winds."
     },
     {
       "id": "peak",
       "text": "Peak",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The pointed top of a mountain."
     },
     {
       "id": "snowpeak",
       "text": "Snowpeak",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A mountain summit covered with snow."
     },
     {
       "id": "melt",
       "text": "Melt",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Make or become liquefied by heat."
     },
     {
       "id": "stone",
       "text": "Stone",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Hard solid non-metallic mineral matter."
     },
     {
       "id": "wall",
       "text": "Wall",
-      "category": "object",
+      "category": "Object",
       "definition": "A continuous vertical brick or stone structure."
     },
     {
       "id": "gate",
       "text": "Gate",
-      "category": "object",
+      "category": "Object",
       "definition": "A hinged barrier used to close an opening in a wall."
     },
     {
       "id": "fortress",
       "text": "Fortress",
-      "category": "place",
+      "category": "Place",
       "definition": "A military stronghold, especially a strongly fortified town."
     },
     {
       "id": "crown",
       "text": "Crown",
-      "category": "object",
+      "category": "Object",
       "definition": "An ornamental circular headdress worn by a monarch."
     },
     {
       "id": "ring",
       "text": "Ring",
-      "category": "object",
+      "category": "Object",
       "definition": "A small circular band, typically of precious metal."
     },
     {
       "id": "royalty",
       "text": "Royalty",
-      "category": "person",
+      "category": "Person",
       "definition": "People of royal status or monarchical dignity."
     },
     {
       "id": "jewelry",
       "text": "Jewelry",
-      "category": "object",
+      "category": "Object",
       "definition": "Personal ornaments such as necklaces and rings."
     },
     {
       "id": "sword",
       "text": "Sword",
-      "category": "object",
+      "category": "Object",
       "definition": "A weapon with a long metal blade and hilt."
     },
     {
       "id": "shield",
       "text": "Shield",
-      "category": "object",
+      "category": "Object",
       "definition": "A broad piece of armor carried on the arm for defense."
     },
     {
       "id": "knight",
       "text": "Knight",
-      "category": "person",
+      "category": "Person",
       "definition": "A medieval warrior of noble birth who served a king."
     },
     {
       "id": "armor",
       "text": "Armor",
-      "category": "object",
+      "category": "Object",
       "definition": "The metal coverings formerly worn by soldiers in battle."
     },
     {
       "id": "wire",
       "text": "Wire",
-      "category": "object",
+      "category": "Object",
       "definition": "Metal drawn out into the form of a thin flexible thread."
     },
     {
       "id": "net",
       "text": "Net",
-      "category": "object",
+      "category": "Object",
       "definition": "Open-meshed fabric or interconnected communication grid."
     },
     {
       "id": "code",
       "text": "Code",
-      "category": "general",
+      "category": "General",
       "definition": "Program instructions for a computer."
     },
     {
       "id": "internet",
       "text": "Internet",
-      "category": "general",
+      "category": "General",
       "definition": "A global computer network providing information facilities."
     },
     {
       "id": "website",
       "text": "Website",
-      "category": "general",
+      "category": "General",
       "definition": "A set of related web pages located under a single domain."
     },
     {
       "id": "beam",
       "text": "Beam",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A ray or shaft of light."
     },
     {
       "id": "crystal",
       "text": "Crystal",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A clear, transparent mineral or glass resembling ice."
     },
     {
       "id": "laser",
       "text": "Laser",
-      "category": "object",
+      "category": "Object",
       "definition": "A device that generates an intense beam of coherent light."
     },
     {
       "id": "hologram",
       "text": "Hologram",
-      "category": "object",
+      "category": "Object",
       "definition": "A three-dimensional image formed by light beams."
     },
     {
       "id": "bot",
       "text": "Bot",
-      "category": "object",
+      "category": "Object",
       "definition": "An autonomous program or mechanical automaton."
     },
     {
       "id": "chip",
       "text": "Chip",
-      "category": "object",
+      "category": "Object",
       "definition": "A tiny wafer of semiconducting material used in electronics."
     },
     {
       "id": "robot",
       "text": "Robot",
-      "category": "object",
+      "category": "Object",
       "definition": "A machine capable of carrying out complex actions automatically."
     },
     {
       "id": "android",
       "text": "Android",
-      "category": "object",
+      "category": "Object",
       "definition": "A robot with a human appearance."
     },
     {
       "id": "rock",
       "text": "Rock",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Solid mineral material forming part of the surface of the earth."
     },
     {
       "id": "leaf",
       "text": "Leaf",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A flattened green outgrowth from the stem of a vascular plant."
     },
     {
       "id": "grass",
       "text": "Grass",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Vegetation consisting of typically short plants with long narrow leaves."
     },
     {
       "id": "root",
       "text": "Root",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The part of a plant that attaches it to the ground."
     },
     {
       "id": "moss",
       "text": "Moss",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A small flowerless green plant that lacks true roots."
     },
     {
       "id": "bark",
       "text": "Bark",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The tough protective outer sheath of the trunk and branches of a tree."
     },
     {
       "id": "thorn",
       "text": "Thorn",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A stiff, sharp-pointed woody projection on a plant."
     },
     {
       "id": "soil",
       "text": "Soil",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The upper layer of earth in which plants grow."
     },
     {
       "id": "dust",
       "text": "Dust",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Fine, dry powder consisting of tiny particles of earth or waste."
     },
     {
       "id": "bush",
       "text": "Bush",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A shrub or clump of shrubs with stems of moderate height."
     },
     {
       "id": "sky",
       "text": "Sky",
-      "category": "weather",
+      "category": "Weather",
       "definition": "The region of the atmosphere and outer space seen from the earth."
     },
     {
       "id": "fog",
       "text": "Fog",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A thick cloud of tiny water droplets suspended in the atmosphere."
     },
     {
       "id": "breeze",
       "text": "Breeze",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A gentle, light wind."
     },
     {
       "id": "wave",
       "text": "Wave",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A ridge or swell moving along the surface of water."
     },
     {
       "id": "drop",
       "text": "Drop",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A small quantity of liquid that falls or is produced in a spherical shape."
     },
     {
       "id": "mist",
       "text": "Mist",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A cloud of tiny water droplets suspended in the atmosphere producing reduced visibility."
     },
     {
       "id": "tide",
       "text": "Tide",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The alternate rising and falling of the sea."
     },
     {
       "id": "foam",
       "text": "Foam",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A mass of small bubbles formed on or in liquid."
     },
     {
       "id": "drift",
       "text": "Drift",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A continuous slow movement from one place to another."
     },
     {
       "id": "gale",
       "text": "Gale",
-      "category": "weather",
+      "category": "Weather",
       "definition": "A very strong wind."
     },
     {
       "id": "spoon",
       "text": "Spoon",
-      "category": "object",
+      "category": "Object",
       "definition": "An implement consisting of a small, shallow oval or round bowl on a long handle."
     },
     {
       "id": "fork",
       "text": "Fork",
-      "category": "object",
+      "category": "Object",
       "definition": "An implement with two or more prongs used for lifting food to the mouth."
     },
     {
       "id": "bowl",
       "text": "Bowl",
-      "category": "object",
+      "category": "Object",
       "definition": "A round, deep dish or basin used for food or liquid."
     },
     {
       "id": "flame",
       "text": "Flame",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A hot glowing body of ignited gas produced by combustion."
     },
     {
       "id": "oven",
       "text": "Oven",
-      "category": "object",
+      "category": "Object",
       "definition": "An enclosed compartment used for heating, baking, or drying."
     },
     {
       "id": "hammer",
       "text": "Hammer",
-      "category": "object",
+      "category": "Object",
       "definition": "A tool with a heavy metal head mounted at right angles to a handle."
     },
     {
       "id": "brick",
       "text": "Brick",
-      "category": "object",
+      "category": "Object",
       "definition": "A small rectangular block of fired or sun-dried clay used in building."
     },
     {
       "id": "coin",
       "text": "Coin",
-      "category": "object",
+      "category": "Object",
       "definition": "A flat, typically round piece of metal with an official stamp."
     },
     {
       "id": "helm",
       "text": "Helm",
-      "category": "object",
+      "category": "Object",
       "definition": "A helmet or protective head covering worn in battle."
     },
     {
       "id": "chain",
       "text": "Chain",
-      "category": "object",
+      "category": "Object",
       "definition": "A series of connected metal rings or links."
     },
     {
       "id": "spark",
       "text": "Spark",
-      "category": "nature",
+      "category": "Nature",
       "definition": "A small fiery particle thrown off from a fire or electrical discharge."
     },
     {
       "id": "gear",
       "text": "Gear",
-      "category": "object",
+      "category": "Object",
       "definition": "A toothed wheel that engages with another to transmit motion."
     },
     {
       "id": "signal",
       "text": "Signal",
-      "category": "general",
+      "category": "General",
       "definition": "An electrical impulse or radio wave transmitted or received."
     },
     {
       "id": "ray",
       "text": "Ray",
-      "category": "nature",
+      "category": "Nature",
       "definition": "Each of the lines in which light or other radiation streams from a point."
     },
     {
       "id": "orbit",
       "text": "Orbit",
-      "category": "nature",
+      "category": "Nature",
       "definition": "The curved path of a celestial object or spacecraft around a star or planet."
     },
     {
       "id": "circuit",
       "text": "Circuit",
-      "category": "object",
+      "category": "Object",
       "definition": "A complete and closed path around which a circulating electric current can flow."
     },
     {
       "id": "core",
       "text": "Core",
-      "category": "object",
+      "category": "Object",
       "definition": "The central or most important part of something."
     },
     {
       "id": "pulse",
       "text": "Pulse",
-      "category": "general",
+      "category": "General",
       "definition": "A single vibration or short burst of sound, electric current, or light."
     },
     {
       "id": "screen",
       "text": "Screen",
-      "category": "object",
+      "category": "Object",
       "definition": "A flat surface on an electronic device on which images or data are displayed."
     },
     {
       "id": "lens",
       "text": "Lens",
-      "category": "object",
+      "category": "Object",
       "definition": "A piece of glass or other transparent material curved so as to concentrate or disperse light rays."
+    },
+    {
+      "id": "sandstone",
+      "text": "Sandstone",
+      "category": "Nature",
+      "definition": "Sedimentary rock consisting of sand or quartz grains."
+    },
+    {
+      "id": "sundial",
+      "text": "Sundial",
+      "category": "Object",
+      "definition": "An instrument showing the time by the shadow of a pointer cast by the sun."
+    },
+    {
+      "id": "goldsmith",
+      "text": "Goldsmith",
+      "category": "Person",
+      "definition": "A person who makes and sells gold articles."
+    },
+    {
+      "id": "sunglasses",
+      "text": "Sunglasses",
+      "category": "Object",
+      "definition": "Glasses with tinted lenses to protect the eyes from sunlight."
+    },
+    {
+      "id": "tomb",
+      "text": "Tomb",
+      "category": "Object",
+      "definition": "A large vault for burying the dead."
+    },
+    {
+      "id": "tombstone",
+      "text": "Tombstone",
+      "category": "Object",
+      "definition": "A stone monument marking a grave."
+    },
+    {
+      "id": "bonfire",
+      "text": "Bonfire",
+      "category": "Nature",
+      "definition": "A large outdoor fire used for warmth or celebration."
+    },
+    {
+      "id": "gem",
+      "text": "Gem",
+      "category": "Object",
+      "definition": "A precious or semiprecious stone, especially when cut and polished."
+    },
+    {
+      "id": "gemstone",
+      "text": "Gemstone",
+      "category": "Object",
+      "definition": "A precious or semiprecious stone used in jewelry."
+    },
+    {
+      "id": "clay",
+      "text": "Clay",
+      "category": "Nature",
+      "definition": "A stiff, sticky fine-grained earth that can be moulded when wet."
+    },
+    {
+      "id": "claypot",
+      "text": "Claypot",
+      "category": "Object",
+      "definition": "A traditional cooking or storage pot made of fired clay."
+    },
+    {
+      "id": "well",
+      "text": "Well",
+      "category": "Object",
+      "definition": "A shaft sunk into the ground to obtain water."
+    },
+    {
+      "id": "waterwell",
+      "text": "Waterwell",
+      "category": "Object",
+      "definition": "A deep hole drilled into the earth to reach water."
+    },
+    {
+      "id": "crossroad",
+      "text": "Crossroad",
+      "category": "Object",
+      "definition": "An intersection of two or more roads."
+    },
+    {
+      "id": "pathway",
+      "text": "Pathway",
+      "category": "Object",
+      "definition": "A track or trail that provides access."
+    },
+    {
+      "id": "hieroglyph",
+      "text": "Hieroglyph",
+      "category": "Object",
+      "definition": "A character of the ancient Egyptian writing system."
+    },
+    {
+      "id": "pharaoh",
+      "text": "Pharaoh",
+      "category": "Person",
+      "definition": "A ruler in ancient Egypt."
+    },
+    {
+      "id": "pyramid",
+      "text": "Pyramid",
+      "category": "Object",
+      "definition": "A monumental structure with a square base and sloping sides."
+    },
+    {
+      "id": "relic",
+      "text": "Relic",
+      "category": "Object",
+      "definition": "An object surviving from an earlier time."
+    },
+    {
+      "id": "cyber",
+      "text": "Cyber",
+      "category": "General",
+      "definition": "Relating to computers, information technology, and virtual reality."
+    },
+    {
+      "id": "cyberspace",
+      "text": "Cyberspace",
+      "category": "General",
+      "definition": "The notional environment in which computer communication occurs."
+    },
+    {
+      "id": "data",
+      "text": "Data",
+      "category": "General",
+      "definition": "Facts and statistics collected together for reference or analysis."
+    },
+    {
+      "id": "base",
+      "text": "Base",
+      "category": "General",
+      "definition": "A conceptual structure or foundation on which something depends."
+    },
+    {
+      "id": "database",
+      "text": "Database",
+      "category": "Object",
+      "definition": "A structured set of data held in a computer."
+    },
+    {
+      "id": "pass",
+      "text": "Pass",
+      "category": "General",
+      "definition": "An authorization or ticket permitting passage or entry."
+    },
+    {
+      "id": "password",
+      "text": "Password",
+      "category": "General",
+      "definition": "A secret word or phrase that must be used to gain admission."
+    },
+    {
+      "id": "key",
+      "text": "Key",
+      "category": "Object",
+      "definition": "A small piece of shaped metal used to operate a lock or keyboard."
+    },
+    {
+      "id": "board",
+      "text": "Board",
+      "category": "Object",
+      "definition": "A flat thin piece of wood or other hard material used for a specific purpose."
+    },
+    {
+      "id": "keyboard",
+      "text": "Keyboard",
+      "category": "Object",
+      "definition": "A panel of keys used to operate a computer or typewriter."
+    },
+    {
+      "id": "firewall",
+      "text": "Firewall",
+      "category": "Object",
+      "definition": "A network security system that monitors and controls incoming traffic."
+    },
+    {
+      "id": "network",
+      "text": "Network",
+      "category": "Object",
+      "definition": "A group of interconnected computers or communication devices."
+    },
+    {
+      "id": "microchip",
+      "text": "Microchip",
+      "category": "Object",
+      "definition": "A miniature electronic circuit manufactured on a wafer of semiconductor."
+    },
+    {
+      "id": "computer",
+      "text": "Computer",
+      "category": "Object",
+      "definition": "An electronic device for storing and processing data."
+    },
+    {
+      "id": "stamp",
+      "text": "Stamp",
+      "category": "Object",
+      "definition": "An impression or mark made by an inked block or tool."
+    },
+    {
+      "id": "timestamp",
+      "text": "Timestamp",
+      "category": "General",
+      "definition": "A digital record of the time of occurrence of a particular event."
+    },
+    {
+      "id": "bitcoin",
+      "text": "Bitcoin",
+      "category": "General",
+      "definition": "A type of digital currency in which a record of transactions is maintained."
+    },
+    {
+      "id": "blueprint",
+      "text": "Blueprint",
+      "category": "Object",
+      "definition": "A design plan or other technical drawing."
+    },
+    {
+      "id": "headset",
+      "text": "Headset",
+      "category": "Object",
+      "definition": "A set of headphones with a built-in microphone."
+    },
+    {
+      "id": "playlist",
+      "text": "Playlist",
+      "category": "General",
+      "definition": "A list of recorded songs or pieces of music to be played."
+    },
+    {
+      "id": "screenshot",
+      "text": "Screenshot",
+      "category": "Object",
+      "definition": "An image of the data displayed on the screen of a computer or mobile."
+    },
+    {
+      "id": "sourcecode",
+      "text": "Sourcecode",
+      "category": "General",
+      "definition": "Text of computer program written in a programming language."
+    },
+    {
+      "id": "matrix",
+      "text": "Matrix",
+      "category": "General",
+      "definition": "An environment or material in which something develops; a grid network."
+    },
+    {
+      "id": "glow",
+      "text": "Glow",
+      "category": "Nature",
+      "definition": "A steady radiance of light from a warm or luminous body."
+    },
+    {
+      "id": "glowstone",
+      "text": "Glowstone",
+      "category": "Nature",
+      "definition": "A luminous magical mineral that shines with radiant light."
+    },
+    {
+      "id": "silver",
+      "text": "Silver",
+      "category": "Object",
+      "definition": "A precious shiny grayish-white metallic element."
+    },
+    {
+      "id": "quicksilver",
+      "text": "Quicksilver",
+      "category": "Nature",
+      "definition": "The liquid metal mercury, known for its swift movement."
+    },
+    {
+      "id": "brim",
+      "text": "Brim",
+      "category": "General",
+      "definition": "The upper edge of something hollow or containing liquid."
+    },
+    {
+      "id": "brimstone",
+      "text": "Brimstone",
+      "category": "Nature",
+      "definition": "Sulfur, historically associated with fiery volcanic essence."
+    },
+    {
+      "id": "blood",
+      "text": "Blood",
+      "category": "Nature",
+      "definition": "The red fluid that circulates in the arteries and veins."
+    },
+    {
+      "id": "bloodstone",
+      "text": "Bloodstone",
+      "category": "Nature",
+      "definition": "A dark green variety of chalcedony with spots of red jasper."
+    },
+    {
+      "id": "shade",
+      "text": "Shade",
+      "category": "Nature",
+      "definition": "Darkness and coolness caused by shelter from direct sunlight."
+    },
+    {
+      "id": "nightshade",
+      "text": "Nightshade",
+      "category": "Nature",
+      "definition": "A mystical flowering plant known in folklore and herbal lore."
+    },
+    {
+      "id": "witch",
+      "text": "Witch",
+      "category": "Person",
+      "definition": "A practitioner of magic and potioncraft."
+    },
+    {
+      "id": "witchcraft",
+      "text": "Witchcraft",
+      "category": "General",
+      "definition": "The practice of magic and brewing magical concoctions."
+    },
+    {
+      "id": "spell",
+      "text": "Spell",
+      "category": "General",
+      "definition": "A form of words used as a magical charm or incantation."
+    },
+    {
+      "id": "spellbook",
+      "text": "Spellbook",
+      "category": "Object",
+      "definition": "A grimoire or tome containing alchemical recipes and magical spells."
+    },
+    {
+      "id": "moonstone",
+      "text": "Moonstone",
+      "category": "Nature",
+      "definition": "A pearly gemstone exhibiting a silvery ethereal luminescence."
+    },
+    {
+      "id": "sunstone",
+      "text": "Sunstone",
+      "category": "Nature",
+      "definition": "A translucent feldspar gem that exhibits a bright golden spangle."
+    },
+    {
+      "id": "blacksmith",
+      "text": "Blacksmith",
+      "category": "Person",
+      "definition": "A metalsmith who creates objects from wrought iron or steel."
+    },
+    {
+      "id": "stardust",
+      "text": "Stardust",
+      "category": "Nature",
+      "definition": "Cosmic dust particles having a magical or ethereal quality."
+    },
+    {
+      "id": "dragonfly",
+      "text": "Dragonfly",
+      "category": "Animal",
+      "definition": "A fast-flying insect with a long body and two pairs of wings."
+    },
+    {
+      "id": "silverware",
+      "text": "Silverware",
+      "category": "Object",
+      "definition": "Dishes, containers, or cutlery made of or plated with silver."
+    },
+    {
+      "id": "goldfinch",
+      "text": "Goldfinch",
+      "category": "Animal",
+      "definition": "A small European songbird with brightly colored yellow plumage."
+    },
+    {
+      "id": "ironwood",
+      "text": "Ironwood",
+      "category": "Nature",
+      "definition": "Exceptionally hard, dense wood with metallic toughness."
+    },
+    {
+      "id": "potion",
+      "text": "Potion",
+      "category": "Object",
+      "definition": "A liquid with magical, medicinal, or poisonous properties."
+    },
+    {
+      "id": "elixir",
+      "text": "Elixir",
+      "category": "Object",
+      "definition": "A magical or medicinal potion capable of prolonging life."
+    },
+    {
+      "id": "cauldron",
+      "text": "Cauldron",
+      "category": "Object",
+      "definition": "A large metal pot with a lid and handle, used for cooking over an open fire."
+    },
+    {
+      "id": "earthquake",
+      "text": "Earthquake",
+      "category": "Nature",
+      "definition": "A sudden violent shaking of the ground resulting from subterranean movements."
+    },
+    {
+      "id": "thunderstorm",
+      "text": "Thunderstorm",
+      "category": "Weather",
+      "definition": "A storm with thunder and lightning and typically also heavy rain."
+    },
+    {
+      "id": "whirl",
+      "text": "Whirl",
+      "category": "General",
+      "definition": "Move or cause to move rapidly round and round."
+    },
+    {
+      "id": "whirlwind",
+      "text": "Whirlwind",
+      "category": "Weather",
+      "definition": "A column of air moving rapidly round and round in a cylindrical shape."
+    },
+    {
+      "id": "tidalwave",
+      "text": "Tidalwave",
+      "category": "Nature",
+      "definition": "An exceptionally large ocean wave caused by an underwater earthquake."
+    },
+    {
+      "id": "firestorm",
+      "text": "Firestorm",
+      "category": "Nature",
+      "definition": "An intense and destructive fire that generates violent winds."
+    },
+    {
+      "id": "lava",
+      "text": "Lava",
+      "category": "Nature",
+      "definition": "Hot molten or semi-fluid rock erupted from a volcano."
+    },
+    {
+      "id": "lavarock",
+      "text": "Lavarock",
+      "category": "Nature",
+      "definition": "Solidified volcanic rock formed from cooled lava."
+    },
+    {
+      "id": "cloudburst",
+      "text": "Cloudburst",
+      "category": "Weather",
+      "definition": "A sudden, violent rainstorm."
+    },
+    {
+      "id": "mudslide",
+      "text": "Mudslide",
+      "category": "Nature",
+      "definition": "A mass of mud and other earth material that moves rapidly down a slope."
+    },
+    {
+      "id": "landslide",
+      "text": "Landslide",
+      "category": "Nature",
+      "definition": "A collapse of a mass of earth or rock from a mountain or cliff."
+    },
+    {
+      "id": "flashflood",
+      "text": "Flashflood",
+      "category": "Nature",
+      "definition": "A sudden local flood, typically due to heavy rain."
+    },
+    {
+      "id": "rockfall",
+      "text": "Rockfall",
+      "category": "Nature",
+      "definition": "A descent of loose rocks down a mountain slope."
+    },
+    {
+      "id": "sunburst",
+      "text": "Sunburst",
+      "category": "Nature",
+      "definition": "A sudden burst of bright sunlight piercing through cloud cover."
+    },
+    {
+      "id": "seaquake",
+      "text": "Seaquake",
+      "category": "Nature",
+      "definition": "An earthquake occurring beneath the seafloor."
+    },
+    {
+      "id": "ash",
+      "text": "Ash",
+      "category": "Nature",
+      "definition": "The powdery residue left after the burning of any substance."
+    },
+    {
+      "id": "ashcloud",
+      "text": "Ashcloud",
+      "category": "Weather",
+      "definition": "A cloud of volcanic ash suspended in the air following an eruption."
+    },
+    {
+      "id": "glacier",
+      "text": "Glacier",
+      "category": "Nature",
+      "definition": "A slowly moving mass or river of ice formed by snow accumulation."
+    },
+    {
+      "id": "magma",
+      "text": "Magma",
+      "category": "Nature",
+      "definition": "Hot fluid or semi-fluid material below the earth's crust."
+    },
+    {
+      "id": "vortex",
+      "text": "Vortex",
+      "category": "Nature",
+      "definition": "A whirling mass of fluid or air, especially a whirlpool."
+    },
+    {
+      "id": "titan",
+      "text": "Titan",
+      "category": "General",
+      "definition": "A person or thing of very great strength, intellect, or importance."
+    },
+    {
+      "id": "smith",
+      "text": "Smith",
+      "category": "Person",
+      "definition": "A worker in metal."
+    },
+    {
+      "id": "bone",
+      "text": "Bone",
+      "category": "Object",
+      "definition": "Any piece of hard, whitish tissue making up the skeleton."
+    },
+    {
+      "id": "cross",
+      "text": "Cross",
+      "category": "Object",
+      "definition": "A mark, object, or figure formed by two intersecting lines."
+    },
+    {
+      "id": "road",
+      "text": "Road",
+      "category": "Place",
+      "definition": "A wide way leading from one place to another."
+    },
+    {
+      "id": "path",
+      "text": "Path",
+      "category": "Place",
+      "definition": "A way or track laid down for walking."
+    },
+    {
+      "id": "way",
+      "text": "Way",
+      "category": "General",
+      "definition": "A route or direction."
+    },
+    {
+      "id": "word",
+      "text": "Word",
+      "category": "General",
+      "definition": "A single distinct meaningful element of speech or writing."
+    },
+    {
+      "id": "work",
+      "text": "Work",
+      "category": "Action",
+      "definition": "Activity involving effort to achieve a purpose."
+    },
+    {
+      "id": "micro",
+      "text": "Micro",
+      "category": "General",
+      "definition": "Extremely small in scale."
+    },
+    {
+      "id": "time",
+      "text": "Time",
+      "category": "Time",
+      "definition": "The indefinite continued progress of existence and events."
+    },
+    {
+      "id": "bit",
+      "text": "Bit",
+      "category": "General",
+      "definition": "A basic unit of information in computing."
+    },
+    {
+      "id": "blue",
+      "text": "Blue",
+      "category": "Quality",
+      "definition": "Of a color intermediate between green and violet."
+    },
+    {
+      "id": "print",
+      "text": "Print",
+      "category": "Action",
+      "definition": "Text or graphics stamped or produced onto a surface."
+    },
+    {
+      "id": "web",
+      "text": "Web",
+      "category": "Object",
+      "definition": "A network of fine threads; the World Wide Web."
+    },
+    {
+      "id": "site",
+      "text": "Site",
+      "category": "Place",
+      "definition": "A location or digital domain."
+    },
+    {
+      "id": "source",
+      "text": "Source",
+      "category": "General",
+      "definition": "A place, person, or origin from which something arises."
+    },
+    {
+      "id": "play",
+      "text": "Play",
+      "category": "Action",
+      "definition": "Engage in recreation or perform music."
+    },
+    {
+      "id": "list",
+      "text": "List",
+      "category": "General",
+      "definition": "A series of connected names or items."
+    },
+    {
+      "id": "shot",
+      "text": "Shot",
+      "category": "Action",
+      "definition": "A single photographic or screen capture."
+    },
+    {
+      "id": "quick",
+      "text": "Quick",
+      "category": "Quality",
+      "definition": "Moving fast or prompt in action."
+    },
+    {
+      "id": "craft",
+      "text": "Craft",
+      "category": "Action",
+      "definition": "An art or trade requiring special skill."
+    },
+    {
+      "id": "book",
+      "text": "Book",
+      "category": "Object",
+      "definition": "A written or printed work bound in covers."
+    },
+    {
+      "id": "ware",
+      "text": "Ware",
+      "category": "Object",
+      "definition": "Manufactured articles or goods of a specified kind."
+    },
+    {
+      "id": "finch",
+      "text": "Finch",
+      "category": "Animal",
+      "definition": "A seed-eating songbird with a conical bill."
+    },
+    {
+      "id": "dragon",
+      "text": "Dragon",
+      "category": "Animal",
+      "definition": "A mythical reptilian creature."
+    },
+    {
+      "id": "black",
+      "text": "Black",
+      "category": "Quality",
+      "definition": "Of the very darkest color."
+    },
+    {
+      "id": "earth",
+      "text": "Earth",
+      "category": "Nature",
+      "definition": "Soil or the solid land surface."
+    },
+    {
+      "id": "quake",
+      "text": "Quake",
+      "category": "Action",
+      "definition": "A violent shaking or tremor."
+    },
+    {
+      "id": "thunder",
+      "text": "Thunder",
+      "category": "Weather",
+      "definition": "A loud crashing noise heard after lightning."
+    },
+    {
+      "id": "tidal",
+      "text": "Tidal",
+      "category": "Nature",
+      "definition": "Relating to or driven by tides."
+    },
+    {
+      "id": "burst",
+      "text": "Burst",
+      "category": "Action",
+      "definition": "A sudden explosion or rupture."
+    },
+    {
+      "id": "flash",
+      "text": "Flash",
+      "category": "Nature",
+      "definition": "A sudden intense burst of light."
+    },
+    {
+      "id": "flood",
+      "text": "Flood",
+      "category": "Nature",
+      "definition": "An overflow of water submerging land."
+    },
+    {
+      "id": "slide",
+      "text": "Slide",
+      "category": "Action",
+      "definition": "A downward glide or descent."
+    },
+    {
+      "id": "fall",
+      "text": "Fall",
+      "category": "Action",
+      "definition": "A descent of materials down a slope."
+    },
+    {
+      "id": "main",
+      "text": "Main",
+      "category": "General",
+      "definition": "Chief in size or importance."
+    },
+    {
+      "id": "frame",
+      "text": "Frame",
+      "category": "Object",
+      "definition": "A rigid structure that encloses or supports something."
+    },
+    {
+      "id": "mainframe",
+      "text": "Mainframe",
+      "category": "Object",
+      "definition": "A large high-speed computer supporting numerous workstations."
     }
   ],
   "chapters": [
@@ -996,6 +1752,34 @@
       "description": "Stellar voyages, laser networks, and robotics.",
       "order": 4,
       "accentColor": "#7209B7"
+    },
+    {
+      "id": "ch-ancient",
+      "name": "The Ancient Citadel",
+      "description": "Sun-drenched desert ruins, hidden pharaonic vaults, and relics of forgotten dynasties.",
+      "order": 5,
+      "accentColor": "#D97706"
+    },
+    {
+      "id": "ch-cyber",
+      "name": "The Cyber Metropolis",
+      "description": "Neon skylines, data streams, digital networks, and futuristic computing matrices.",
+      "order": 6,
+      "accentColor": "#06B6D4"
+    },
+    {
+      "id": "ch-alchemy",
+      "name": "The Alchemist's Lab",
+      "description": "Mystic cauldrons, glowing minerals, enchanted spellbooks, and arcane metallurgy.",
+      "order": 7,
+      "accentColor": "#8B5CF6"
+    },
+    {
+      "id": "ch-elemental",
+      "name": "The Primal Core",
+      "description": "Raw volcanic fury, glacial peaks, thunderous typhoons, and elemental cataclysms.",
+      "order": 8,
+      "accentColor": "#EF4444"
     }
   ],
   "levels": [
@@ -4087,6 +4871,3218 @@
         {
           "text": "Metal forms the robot body, upgraded with silicon chips.",
           "targetWordId": "robot"
+        }
+      ]
+    },
+    {
+      "id": "ancient-01",
+      "name": "Dune Crossing",
+      "description": "Traverse the shifting sands outside the citadel.",
+      "chapterId": "ch-ancient",
+      "order": 1,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 35,
+        "coins": 17,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "tomb",
+          "count": 1
+        },
+        {
+          "wordId": "well",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        },
+        {
+          "wordId": "bone",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sandstone",
+          "inputs": [
+            "sand",
+            "stone"
+          ],
+          "output": "sandstone",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sandstone",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of sandstone.",
+          "targetWordId": "sandstone"
+        }
+      ]
+    },
+    {
+      "id": "ancient-02",
+      "name": "Shadows of Time",
+      "description": "Read the ancient hour from the sun-cast shadow.",
+      "chapterId": "ch-ancient",
+      "order": 2,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 40,
+        "coins": 19,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "relic",
+          "count": 1
+        },
+        {
+          "wordId": "path",
+          "count": 1
+        },
+        {
+          "wordId": "tomb",
+          "count": 1
+        },
+        {
+          "wordId": "well",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sundial",
+          "inputs": [
+            "sun",
+            "stone"
+          ],
+          "output": "sundial",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sundial",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of sundial.",
+          "targetWordId": "sundial"
+        }
+      ]
+    },
+    {
+      "id": "ancient-03",
+      "name": "Desert Tempest",
+      "description": "Seek shelter as a fierce sandstorm approaches.",
+      "chapterId": "ch-ancient",
+      "order": 3,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 45,
+        "coins": 21,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "tomb",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sandstorm",
+          "inputs": [
+            "sand",
+            "storm"
+          ],
+          "output": "sandstorm",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-sandstone2",
+          "inputs": [
+            "sand",
+            "stone"
+          ],
+          "output": "sandstone",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sandstorm",
+          "isRequired": true
+        },
+        {
+          "wordId": "sandstone",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of sandstorm.",
+          "targetWordId": "sandstorm"
+        }
+      ]
+    },
+    {
+      "id": "ancient-04",
+      "name": "The Goldsmith Vault",
+      "description": "Enter the subterranean vault of the royal artisans.",
+      "chapterId": "ch-ancient",
+      "order": 4,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 50,
+        "coins": 23,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "smith",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "coin",
+          "count": 1
+        },
+        {
+          "wordId": "brick",
+          "count": 1
+        },
+        {
+          "wordId": "hammer",
+          "count": 1
+        },
+        {
+          "wordId": "relic",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-goldsmith",
+          "inputs": [
+            "gold",
+            "smith"
+          ],
+          "output": "goldsmith",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-sandstone3",
+          "inputs": [
+            "sand",
+            "stone"
+          ],
+          "output": "sandstone",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "goldsmith",
+          "isRequired": true
+        },
+        {
+          "wordId": "sandstone",
+          "isRequired": false
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of goldsmith.",
+          "targetWordId": "goldsmith"
+        }
+      ]
+    },
+    {
+      "id": "ancient-05",
+      "name": "Forgotten Crypt",
+      "description": "A silent monument buried in the dunes.",
+      "chapterId": "ch-ancient",
+      "order": 5,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 55,
+        "coins": 25,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "tomb",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "bone",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "relic",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "well",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-tombstone",
+          "inputs": [
+            "tomb",
+            "stone"
+          ],
+          "output": "tombstone",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-bonfire",
+          "inputs": [
+            "bone",
+            "fire"
+          ],
+          "output": "bonfire",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "tombstone",
+          "isRequired": true
+        },
+        {
+          "wordId": "bonfire",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of tombstone.",
+          "targetWordId": "tombstone"
+        }
+      ]
+    },
+    {
+      "id": "ancient-06",
+      "name": "The Oasis Well",
+      "description": "Fresh groundwater drawn in rustic vessels.",
+      "chapterId": "ch-ancient",
+      "order": 6,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 60,
+        "coins": 27,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "water",
+          "count": 1
+        },
+        {
+          "wordId": "well",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "tomb",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "bone",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "relic",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-waterwell",
+          "inputs": [
+            "water",
+            "well"
+          ],
+          "output": "waterwell",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-claypot",
+          "inputs": [
+            "clay",
+            "pot"
+          ],
+          "output": "claypot",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "waterwell",
+          "isRequired": true
+        },
+        {
+          "wordId": "claypot",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of waterwell.",
+          "targetWordId": "waterwell"
+        }
+      ]
+    },
+    {
+      "id": "ancient-07",
+      "name": "Jewel of the Pharaoh",
+      "description": "A cut gemstone placed upon the ceremonial altar.",
+      "chapterId": "ch-ancient",
+      "order": 7,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "hard"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 65,
+        "coins": 29,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "gem",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "smith",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "relic",
+          "count": 1
+        },
+        {
+          "wordId": "bone",
+          "count": 1
+        },
+        {
+          "wordId": "tomb",
+          "count": 1
+        },
+        {
+          "wordId": "well",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-gemstone",
+          "inputs": [
+            "gem",
+            "stone"
+          ],
+          "output": "gemstone",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-goldsmith2",
+          "inputs": [
+            "gold",
+            "smith"
+          ],
+          "output": "goldsmith",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "gemstone",
+          "isRequired": true
+        },
+        {
+          "wordId": "goldsmith",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of gemstone.",
+          "targetWordId": "gemstone"
+        }
+      ]
+    },
+    {
+      "id": "ancient-08",
+      "name": "Citadel Crossroads",
+      "description": "Intersecting highways leading to the grand pyramid.",
+      "chapterId": "ch-ancient",
+      "order": 8,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-ancient",
+          "hard"
+        ]
+      },
+      "parMoves": 3,
+      "maxStars": 3,
+      "reward": {
+        "xp": 70,
+        "coins": 31,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "cross",
+          "count": 1
+        },
+        {
+          "wordId": "road",
+          "count": 1
+        },
+        {
+          "wordId": "path",
+          "count": 1
+        },
+        {
+          "wordId": "way",
+          "count": 1
+        },
+        {
+          "wordId": "gem",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "sand",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "relic",
+          "count": 1
+        },
+        {
+          "wordId": "clay",
+          "count": 1
+        },
+        {
+          "wordId": "tomb",
+          "count": 1
+        },
+        {
+          "wordId": "bone",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-crossroad",
+          "inputs": [
+            "cross",
+            "road"
+          ],
+          "output": "crossroad",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-pathway",
+          "inputs": [
+            "path",
+            "way"
+          ],
+          "output": "pathway",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-gemstone2",
+          "inputs": [
+            "gem",
+            "stone"
+          ],
+          "output": "gemstone",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "crossroad",
+          "isRequired": true
+        },
+        {
+          "wordId": "pathway",
+          "isRequired": true
+        },
+        {
+          "wordId": "gemstone",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of crossroad.",
+          "targetWordId": "crossroad"
+        }
+      ]
+    },
+    {
+      "id": "cyber-01",
+      "name": "Terminal Boot",
+      "description": "Enter credentials into the neon terminal.",
+      "chapterId": "ch-cyber",
+      "order": 1,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 35,
+        "coins": 17,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "pass",
+          "count": 1
+        },
+        {
+          "wordId": "word",
+          "count": 1
+        },
+        {
+          "wordId": "key",
+          "count": 1
+        },
+        {
+          "wordId": "board",
+          "count": 1
+        },
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "base",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "bot",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-password",
+          "inputs": [
+            "pass",
+            "word"
+          ],
+          "output": "password",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "password",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of password.",
+          "targetWordId": "password"
+        }
+      ]
+    },
+    {
+      "id": "cyber-02",
+      "name": "Input Matrix",
+      "description": "A tactile mechanical board for typing raw instructions.",
+      "chapterId": "ch-cyber",
+      "order": 2,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 40,
+        "coins": 19,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "key",
+          "count": 1
+        },
+        {
+          "wordId": "board",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "code",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "pass",
+          "count": 1
+        },
+        {
+          "wordId": "laser",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-keyboard",
+          "inputs": [
+            "key",
+            "board"
+          ],
+          "output": "keyboard",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "keyboard",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of keyboard.",
+          "targetWordId": "keyboard"
+        }
+      ]
+    },
+    {
+      "id": "cyber-03",
+      "name": "Grid Infrastructure",
+      "description": "Connect relational tables and network gateways.",
+      "chapterId": "ch-cyber",
+      "order": 3,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 45,
+        "coins": 21,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "base",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "work",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "laser",
+          "count": 1
+        },
+        {
+          "wordId": "pulse",
+          "count": 1
+        },
+        {
+          "wordId": "key",
+          "count": 1
+        },
+        {
+          "wordId": "bot",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-database",
+          "inputs": [
+            "data",
+            "base"
+          ],
+          "output": "database",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-network",
+          "inputs": [
+            "net",
+            "work"
+          ],
+          "output": "network",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "database",
+          "isRequired": true
+        },
+        {
+          "wordId": "network",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of database.",
+          "targetWordId": "database"
+        }
+      ]
+    },
+    {
+      "id": "cyber-04",
+      "name": "Defensive Perimeter",
+      "description": "Erect a firewall while traversing cyberspace.",
+      "chapterId": "ch-cyber",
+      "order": 4,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 50,
+        "coins": 23,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "fire",
+          "count": 1
+        },
+        {
+          "wordId": "wall",
+          "count": 1
+        },
+        {
+          "wordId": "cyber",
+          "count": 1
+        },
+        {
+          "wordId": "space",
+          "count": 1
+        },
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "code",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "key",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-firewall",
+          "inputs": [
+            "fire",
+            "wall"
+          ],
+          "output": "firewall",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-cyberspace",
+          "inputs": [
+            "cyber",
+            "space"
+          ],
+          "output": "cyberspace",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "firewall",
+          "isRequired": true
+        },
+        {
+          "wordId": "cyberspace",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of firewall.",
+          "targetWordId": "firewall"
+        }
+      ]
+    },
+    {
+      "id": "cyber-05",
+      "name": "Silicon Engine",
+      "description": "High-density microchip powering mainframe computer nodes.",
+      "chapterId": "ch-cyber",
+      "order": 5,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 55,
+        "coins": 25,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "micro",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "main",
+          "count": 1
+        },
+        {
+          "wordId": "frame",
+          "count": 1
+        },
+        {
+          "wordId": "laser",
+          "count": 1
+        },
+        {
+          "wordId": "code",
+          "count": 1
+        },
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "bot",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "pulse",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-microchip",
+          "inputs": [
+            "micro",
+            "chip"
+          ],
+          "output": "microchip",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-mainframe",
+          "inputs": [
+            "main",
+            "frame"
+          ],
+          "output": "mainframe",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "microchip",
+          "isRequired": true
+        },
+        {
+          "wordId": "mainframe",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of microchip.",
+          "targetWordId": "microchip"
+        }
+      ]
+    },
+    {
+      "id": "cyber-06",
+      "name": "Digital Ledger",
+      "description": "Verified timestamps on decentralized blocks.",
+      "chapterId": "ch-cyber",
+      "order": 6,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 60,
+        "coins": 27,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "time",
+          "count": 1
+        },
+        {
+          "wordId": "stamp",
+          "count": 1
+        },
+        {
+          "wordId": "bit",
+          "count": 1
+        },
+        {
+          "wordId": "coin",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "code",
+          "count": 1
+        },
+        {
+          "wordId": "key",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "bot",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-timestamp",
+          "inputs": [
+            "time",
+            "stamp"
+          ],
+          "output": "timestamp",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-bitcoin",
+          "inputs": [
+            "bit",
+            "coin"
+          ],
+          "output": "bitcoin",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "timestamp",
+          "isRequired": true
+        },
+        {
+          "wordId": "bitcoin",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of timestamp.",
+          "targetWordId": "timestamp"
+        }
+      ]
+    },
+    {
+      "id": "cyber-07",
+      "name": "Developer Console",
+      "description": "Review blueprints and deploy functional websites.",
+      "chapterId": "ch-cyber",
+      "order": 7,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "hard"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 65,
+        "coins": 29,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "blue",
+          "count": 1
+        },
+        {
+          "wordId": "print",
+          "count": 1
+        },
+        {
+          "wordId": "web",
+          "count": 1
+        },
+        {
+          "wordId": "site",
+          "count": 1
+        },
+        {
+          "wordId": "code",
+          "count": 1
+        },
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "bot",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "laser",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-blueprint",
+          "inputs": [
+            "blue",
+            "print"
+          ],
+          "output": "blueprint",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-website",
+          "inputs": [
+            "web",
+            "site"
+          ],
+          "output": "website",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "blueprint",
+          "isRequired": true
+        },
+        {
+          "wordId": "website",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of blueprint.",
+          "targetWordId": "blueprint"
+        }
+      ]
+    },
+    {
+      "id": "cyber-08",
+      "name": "Full Stack Overload",
+      "description": "Source code, playlists, and capture screens in unison.",
+      "chapterId": "ch-cyber",
+      "order": 8,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-cyber",
+          "hard"
+        ]
+      },
+      "parMoves": 3,
+      "maxStars": 3,
+      "reward": {
+        "xp": 70,
+        "coins": 31,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "source",
+          "count": 1
+        },
+        {
+          "wordId": "code",
+          "count": 1
+        },
+        {
+          "wordId": "play",
+          "count": 1
+        },
+        {
+          "wordId": "list",
+          "count": 1
+        },
+        {
+          "wordId": "screen",
+          "count": 1
+        },
+        {
+          "wordId": "shot",
+          "count": 1
+        },
+        {
+          "wordId": "data",
+          "count": 1
+        },
+        {
+          "wordId": "chip",
+          "count": 1
+        },
+        {
+          "wordId": "net",
+          "count": 1
+        },
+        {
+          "wordId": "bot",
+          "count": 1
+        },
+        {
+          "wordId": "key",
+          "count": 1
+        },
+        {
+          "wordId": "laser",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-sourcecode",
+          "inputs": [
+            "source",
+            "code"
+          ],
+          "output": "sourcecode",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-playlist",
+          "inputs": [
+            "play",
+            "list"
+          ],
+          "output": "playlist",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-screenshot",
+          "inputs": [
+            "screen",
+            "shot"
+          ],
+          "output": "screenshot",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "sourcecode",
+          "isRequired": true
+        },
+        {
+          "wordId": "playlist",
+          "isRequired": true
+        },
+        {
+          "wordId": "screenshot",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of sourcecode.",
+          "targetWordId": "sourcecode"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-01",
+      "name": "Luminous Powder",
+      "description": "A glowing stone ground into luminescent elixir dust.",
+      "chapterId": "ch-alchemy",
+      "order": 1,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 35,
+        "coins": 17,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "glow",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "flame",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "drop",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-glowstone",
+          "inputs": [
+            "glow",
+            "stone"
+          ],
+          "output": "glowstone",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "glowstone",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of glowstone.",
+          "targetWordId": "glowstone"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-02",
+      "name": "Fluid Metal",
+      "description": "Liquid mercury that darts like a quick silver serpent.",
+      "chapterId": "ch-alchemy",
+      "order": 2,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 40,
+        "coins": 19,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "quick",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "potion",
+          "count": 1
+        },
+        {
+          "wordId": "water",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-quicksilver",
+          "inputs": [
+            "quick",
+            "silver"
+          ],
+          "output": "quicksilver",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "quicksilver",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of quicksilver.",
+          "targetWordId": "quicksilver"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-03",
+      "name": "Sulfur & Jasper",
+      "description": "Combine pungent brimstone and mottled bloodstone.",
+      "chapterId": "ch-alchemy",
+      "order": 3,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 45,
+        "coins": 21,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "brim",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "blood",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "potion",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "flame",
+          "count": 1
+        },
+        {
+          "wordId": "glow",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-brimstone",
+          "inputs": [
+            "brim",
+            "stone"
+          ],
+          "output": "brimstone",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-bloodstone",
+          "inputs": [
+            "blood",
+            "stone"
+          ],
+          "output": "bloodstone",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "brimstone",
+          "isRequired": true
+        },
+        {
+          "wordId": "bloodstone",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of brimstone.",
+          "targetWordId": "brimstone"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-04",
+      "name": "Midnight Herbalism",
+      "description": "Botanical witchcraft brewed under the waning crescent.",
+      "chapterId": "ch-alchemy",
+      "order": 4,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 50,
+        "coins": 23,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "night",
+          "count": 1
+        },
+        {
+          "wordId": "shade",
+          "count": 1
+        },
+        {
+          "wordId": "witch",
+          "count": 1
+        },
+        {
+          "wordId": "craft",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "glow",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-nightshade",
+          "inputs": [
+            "night",
+            "shade"
+          ],
+          "output": "nightshade",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-witchcraft",
+          "inputs": [
+            "witch",
+            "craft"
+          ],
+          "output": "witchcraft",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "nightshade",
+          "isRequired": true
+        },
+        {
+          "wordId": "witchcraft",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of nightshade.",
+          "targetWordId": "nightshade"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-05",
+      "name": "Grimoire of the Moon",
+      "description": "Read sacred spells inscribed on moonlit mineral.",
+      "chapterId": "ch-alchemy",
+      "order": 5,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 55,
+        "coins": 25,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "spell",
+          "count": 1
+        },
+        {
+          "wordId": "book",
+          "count": 1
+        },
+        {
+          "wordId": "moon",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "glow",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "potion",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "flame",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-spellbook",
+          "inputs": [
+            "spell",
+            "book"
+          ],
+          "output": "spellbook",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-moonstone",
+          "inputs": [
+            "moon",
+            "stone"
+          ],
+          "output": "moonstone",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "spellbook",
+          "isRequired": true
+        },
+        {
+          "wordId": "moonstone",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of spellbook.",
+          "targetWordId": "spellbook"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-06",
+      "name": "Cosmic Sparks",
+      "description": "Glimmering fireflies dancing in floating stardust.",
+      "chapterId": "ch-alchemy",
+      "order": 6,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 60,
+        "coins": 27,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "fire",
+          "count": 1
+        },
+        {
+          "wordId": "fly",
+          "count": 1
+        },
+        {
+          "wordId": "star",
+          "count": 1
+        },
+        {
+          "wordId": "dust",
+          "count": 1
+        },
+        {
+          "wordId": "moon",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "glow",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-firefly-alch",
+          "inputs": [
+            "fire",
+            "fly"
+          ],
+          "output": "firefly",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-stardust",
+          "inputs": [
+            "star",
+            "dust"
+          ],
+          "output": "stardust",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "firefly",
+          "isRequired": true
+        },
+        {
+          "wordId": "stardust",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of firefly.",
+          "targetWordId": "firefly"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-07",
+      "name": "Noble Metallurgy",
+      "description": "Hammering dense ironwood and fine silverware.",
+      "chapterId": "ch-alchemy",
+      "order": 7,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "hard"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 65,
+        "coins": 29,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "iron",
+          "count": 1
+        },
+        {
+          "wordId": "wood",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "ware",
+          "count": 1
+        },
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "flame",
+          "count": 1
+        },
+        {
+          "wordId": "pot",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-ironwood",
+          "inputs": [
+            "iron",
+            "wood"
+          ],
+          "output": "ironwood",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-silverware",
+          "inputs": [
+            "silver",
+            "ware"
+          ],
+          "output": "silverware",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "ironwood",
+          "isRequired": true
+        },
+        {
+          "wordId": "silverware",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of ironwood.",
+          "targetWordId": "ironwood"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-08",
+      "name": "The Magnum Opus",
+      "description": "Forge goldfinch, dragonfly, and master blacksmith tools.",
+      "chapterId": "ch-alchemy",
+      "order": 8,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-alchemy",
+          "hard"
+        ]
+      },
+      "parMoves": 3,
+      "maxStars": 3,
+      "reward": {
+        "xp": 70,
+        "coins": 31,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "gold",
+          "count": 1
+        },
+        {
+          "wordId": "finch",
+          "count": 1
+        },
+        {
+          "wordId": "dragon",
+          "count": 1
+        },
+        {
+          "wordId": "fly",
+          "count": 1
+        },
+        {
+          "wordId": "black",
+          "count": 1
+        },
+        {
+          "wordId": "smith",
+          "count": 1
+        },
+        {
+          "wordId": "silver",
+          "count": 1
+        },
+        {
+          "wordId": "stone",
+          "count": 1
+        },
+        {
+          "wordId": "glow",
+          "count": 1
+        },
+        {
+          "wordId": "spark",
+          "count": 1
+        },
+        {
+          "wordId": "cauldron",
+          "count": 1
+        },
+        {
+          "wordId": "flame",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-goldfinch",
+          "inputs": [
+            "gold",
+            "finch"
+          ],
+          "output": "goldfinch",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-dragonfly",
+          "inputs": [
+            "dragon",
+            "fly"
+          ],
+          "output": "dragonfly",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-blacksmith",
+          "inputs": [
+            "black",
+            "smith"
+          ],
+          "output": "blacksmith",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "goldfinch",
+          "isRequired": true
+        },
+        {
+          "wordId": "dragonfly",
+          "isRequired": true
+        },
+        {
+          "wordId": "blacksmith",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of goldfinch.",
+          "targetWordId": "goldfinch"
+        }
+      ]
+    },
+    {
+      "id": "elemental-01",
+      "name": "Tectonic Shock",
+      "description": "The earth fractures in a sudden violent shudder.",
+      "chapterId": "ch-elemental",
+      "order": 1,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 35,
+        "coins": 17,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "earth",
+          "count": 1
+        },
+        {
+          "wordId": "quake",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        },
+        {
+          "wordId": "lava",
+          "count": 1
+        },
+        {
+          "wordId": "thunder",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-earthquake",
+          "inputs": [
+            "earth",
+            "quake"
+          ],
+          "output": "earthquake",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "earthquake",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of earthquake.",
+          "targetWordId": "earthquake"
+        }
+      ]
+    },
+    {
+      "id": "elemental-02",
+      "name": "Atmospheric Fury",
+      "description": "Lightning branches across a dark tempest.",
+      "chapterId": "ch-elemental",
+      "order": 2,
+      "difficulty": "Easy",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "easy"
+        ]
+      },
+      "parMoves": 1,
+      "maxStars": 3,
+      "reward": {
+        "xp": 40,
+        "coins": 19,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "thunder",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "cloud",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        },
+        {
+          "wordId": "earth",
+          "count": 1
+        },
+        {
+          "wordId": "quake",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-thunderstorm",
+          "inputs": [
+            "thunder",
+            "storm"
+          ],
+          "output": "thunderstorm",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "thunderstorm",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of thunderstorm.",
+          "targetWordId": "thunderstorm"
+        }
+      ]
+    },
+    {
+      "id": "elemental-03",
+      "name": "Vortex & Tsunami",
+      "description": "Whirling vortex winds triggering an oceanic surge.",
+      "chapterId": "ch-elemental",
+      "order": 3,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 45,
+        "coins": 21,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "whirl",
+          "count": 1
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "tidal",
+          "count": 1
+        },
+        {
+          "wordId": "wave",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "lava",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-whirlwind",
+          "inputs": [
+            "whirl",
+            "wind"
+          ],
+          "output": "whirlwind",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-tidalwave",
+          "inputs": [
+            "tidal",
+            "wave"
+          ],
+          "output": "tidalwave",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "whirlwind",
+          "isRequired": true
+        },
+        {
+          "wordId": "tidalwave",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of whirlwind.",
+          "targetWordId": "whirlwind"
+        }
+      ]
+    },
+    {
+      "id": "elemental-04",
+      "name": "Magma & Ice",
+      "description": "Lava rocks cooling adjacent to colossal icebergs.",
+      "chapterId": "ch-elemental",
+      "order": 4,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 50,
+        "coins": 23,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "lava",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        },
+        {
+          "wordId": "berg",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        },
+        {
+          "wordId": "frost",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "quake",
+          "count": 1
+        },
+        {
+          "wordId": "water",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-lavarock",
+          "inputs": [
+            "lava",
+            "rock"
+          ],
+          "output": "lavarock",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-iceberg",
+          "inputs": [
+            "ice",
+            "berg"
+          ],
+          "output": "iceberg",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "lavarock",
+          "isRequired": true
+        },
+        {
+          "wordId": "iceberg",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of lavarock.",
+          "targetWordId": "lavarock"
+        }
+      ]
+    },
+    {
+      "id": "elemental-05",
+      "name": "Frozen Tempest",
+      "description": "Bitter frostbite within a roaring firestorm.",
+      "chapterId": "ch-elemental",
+      "order": 5,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 55,
+        "coins": 25,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "frost",
+          "count": 1
+        },
+        {
+          "wordId": "bite",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        },
+        {
+          "wordId": "lava",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        },
+        {
+          "wordId": "thunder",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-frostbite",
+          "inputs": [
+            "frost",
+            "bite"
+          ],
+          "output": "frostbite",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-firestorm",
+          "inputs": [
+            "fire",
+            "storm"
+          ],
+          "output": "firestorm",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "frostbite",
+          "isRequired": true
+        },
+        {
+          "wordId": "firestorm",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of frostbite.",
+          "targetWordId": "frostbite"
+        }
+      ]
+    },
+    {
+      "id": "elemental-06",
+      "name": "Torrential Deluge",
+      "description": "A torrential cloudburst triggers an overflowing flash flood.",
+      "chapterId": "ch-elemental",
+      "order": 6,
+      "difficulty": "Medium",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "medium"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 60,
+        "coins": 27,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "cloud",
+          "count": 1
+        },
+        {
+          "wordId": "burst",
+          "count": 1
+        },
+        {
+          "wordId": "flash",
+          "count": 1
+        },
+        {
+          "wordId": "flood",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "mud",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        },
+        {
+          "wordId": "wind",
+          "count": 1
+        },
+        {
+          "wordId": "water",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-cloudburst",
+          "inputs": [
+            "cloud",
+            "burst"
+          ],
+          "output": "cloudburst",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-flashflood",
+          "inputs": [
+            "flash",
+            "flood"
+          ],
+          "output": "flashflood",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "cloudburst",
+          "isRequired": true
+        },
+        {
+          "wordId": "flashflood",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of cloudburst.",
+          "targetWordId": "cloudburst"
+        }
+      ]
+    },
+    {
+      "id": "elemental-07",
+      "name": "Slope Collapse",
+      "description": "Destructive mudslides and rockfalls cascading down cliffs.",
+      "chapterId": "ch-elemental",
+      "order": 7,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "hard"
+        ]
+      },
+      "parMoves": 2,
+      "maxStars": 3,
+      "reward": {
+        "xp": 65,
+        "coins": 29,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "mud",
+          "count": 1
+        },
+        {
+          "wordId": "slide",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "fall",
+          "count": 1
+        },
+        {
+          "wordId": "earth",
+          "count": 1
+        },
+        {
+          "wordId": "quake",
+          "count": 1
+        },
+        {
+          "wordId": "rain",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        },
+        {
+          "wordId": "lava",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-mudslide",
+          "inputs": [
+            "mud",
+            "slide"
+          ],
+          "output": "mudslide",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-rockfall",
+          "inputs": [
+            "rock",
+            "fall"
+          ],
+          "output": "rockfall",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "mudslide",
+          "isRequired": true
+        },
+        {
+          "wordId": "rockfall",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of mudslide.",
+          "targetWordId": "mudslide"
+        }
+      ]
+    },
+    {
+      "id": "elemental-08",
+      "name": "Primal Cataclysm",
+      "description": "A seaquake and volcanic ashcloud herald the sunburst.",
+      "chapterId": "ch-elemental",
+      "order": 8,
+      "difficulty": "Hard",
+      "metadata": {
+        "author": "System",
+        "version": 1,
+        "tags": [
+          "ch-elemental",
+          "hard"
+        ]
+      },
+      "parMoves": 3,
+      "maxStars": 3,
+      "reward": {
+        "xp": 70,
+        "coins": 31,
+        "bonusCoinsPerOptional": 10
+      },
+      "initialWords": [
+        {
+          "wordId": "sea",
+          "count": 1
+        },
+        {
+          "wordId": "quake",
+          "count": 1
+        },
+        {
+          "wordId": "ash",
+          "count": 1
+        },
+        {
+          "wordId": "cloud",
+          "count": 1
+        },
+        {
+          "wordId": "sun",
+          "count": 1
+        },
+        {
+          "wordId": "burst",
+          "count": 1
+        },
+        {
+          "wordId": "lava",
+          "count": 1
+        },
+        {
+          "wordId": "ice",
+          "count": 1
+        },
+        {
+          "wordId": "rock",
+          "count": 1
+        },
+        {
+          "wordId": "thunder",
+          "count": 1
+        },
+        {
+          "wordId": "storm",
+          "count": 1
+        },
+        {
+          "wordId": "fire",
+          "count": 1
+        }
+      ],
+      "recipes": [
+        {
+          "id": "r-seaquake",
+          "inputs": [
+            "sea",
+            "quake"
+          ],
+          "output": "seaquake",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-ashcloud",
+          "inputs": [
+            "ash",
+            "cloud"
+          ],
+          "output": "ashcloud",
+          "kind": "Compound"
+        },
+        {
+          "id": "r-sunburst",
+          "inputs": [
+            "sun",
+            "burst"
+          ],
+          "output": "sunburst",
+          "kind": "Compound"
+        }
+      ],
+      "objectives": [
+        {
+          "wordId": "seaquake",
+          "isRequired": true
+        },
+        {
+          "wordId": "ashcloud",
+          "isRequired": true
+        },
+        {
+          "wordId": "sunburst",
+          "isRequired": true
+        }
+      ],
+      "hints": [
+        {
+          "text": "Seek the secrets of seaquake.",
+          "targetWordId": "seaquake"
         }
       ]
     }
