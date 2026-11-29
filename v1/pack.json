@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 6,
+  "schemaVersion": 7,
   "words": [
     {
       "id": "sun",
@@ -1789,11 +1789,13 @@
       "description": "Join two words to make a new one.",
       "chapterId": "ch-earth",
       "order": 1,
-      "difficulty": "tutorial",
+      "difficulty": "Tutorial",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "tutorial"
+        ]
       },
       "initialWords": [
         {
@@ -1863,11 +1865,13 @@
       "description": "Some words need a surprising partner.",
       "chapterId": "ch-earth",
       "order": 2,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -1940,11 +1944,13 @@
       "description": "Three discoveries, no competition for cards.",
       "chapterId": "ch-earth",
       "order": 3,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -2060,11 +2066,13 @@
       "description": "Three words can combine at once - and spare cards matter.",
       "chapterId": "ch-earth",
       "order": 4,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -2173,11 +2181,13 @@
       "description": "A cosy shelter perched high in the branches.",
       "chapterId": "ch-earth",
       "order": 5,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -2255,11 +2265,13 @@
       "description": "Warm embers and glowing beetles in the dark.",
       "chapterId": "ch-earth",
       "order": 6,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -2354,11 +2366,13 @@
       "description": "Vast green expanses and tree dwellings.",
       "chapterId": "ch-earth",
       "order": 7,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -2457,12 +2471,13 @@
       "description": "Shape the desert dunes and hot desert glass.",
       "chapterId": "ch-earth",
       "order": 8,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-desert",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -2552,12 +2567,13 @@
       "description": "Harness intense desert heat to produce mirage and storms.",
       "chapterId": "ch-earth",
       "order": 9,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-desert",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -2651,12 +2667,13 @@
       "description": "Find water in the sands to grow an oasis.",
       "chapterId": "ch-earth",
       "order": 10,
-      "difficulty": "medium",
+      "difficulty": "Hard",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-desert",
-          "expansion"
+          "expansion",
+          "hard"
         ]
       },
       "parMoves": 2,
@@ -2754,11 +2771,13 @@
       "description": "This level has more than one valid solution.",
       "chapterId": "ch-elements",
       "order": 1,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -2837,11 +2856,13 @@
       "description": "A two-step chain with a spare snow for a bonus.",
       "chapterId": "ch-elements",
       "order": 2,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -2941,11 +2962,13 @@
       "description": "Opposites and in-betweens.",
       "chapterId": "ch-elements",
       "order": 3,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -3036,11 +3059,13 @@
       "description": "Category rules: any two weather words make a storm.",
       "chapterId": "ch-elements",
       "order": 4,
-      "difficulty": "expert",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -3127,11 +3152,13 @@
       "description": "Explore the shoreline for wonders left by the tide.",
       "chapterId": "ch-elements",
       "order": 5,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -3226,11 +3253,13 @@
       "description": "Find curious animals swimming in the blue.",
       "chapterId": "ch-elements",
       "order": 6,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -3325,11 +3354,13 @@
       "description": "Build along the seashore before the tide comes in.",
       "chapterId": "ch-elements",
       "order": 7,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -3428,12 +3459,13 @@
       "description": "Endure the icy chill of the freezing canyon.",
       "chapterId": "ch-elements",
       "order": 8,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-frozen",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -3527,12 +3559,13 @@
       "description": "Carve massive icebergs amidst raging blizzards.",
       "chapterId": "ch-elements",
       "order": 9,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-frozen",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -3626,12 +3659,13 @@
       "description": "Conquer the snow-capped summit.",
       "chapterId": "ch-elements",
       "order": 10,
-      "difficulty": "medium",
+      "difficulty": "Hard",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-frozen",
-          "expansion"
+          "expansion",
+          "hard"
         ]
       },
       "parMoves": 2,
@@ -3729,12 +3763,13 @@
       "description": "Cook delicious pancakes and fresh breakfast omelet.",
       "chapterId": "ch-craft",
       "order": 1,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-kitchen",
-          "expansion"
+          "expansion",
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -3820,12 +3855,13 @@
       "description": "Blend fruits and dairy into refreshing shakes.",
       "chapterId": "ch-craft",
       "order": 2,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-kitchen",
-          "expansion"
+          "expansion",
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -3911,12 +3947,13 @@
       "description": "Craft fine pots and cups for afternoon tea.",
       "chapterId": "ch-craft",
       "order": 3,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-kitchen",
-          "expansion"
+          "expansion",
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -4006,12 +4043,13 @@
       "description": "Build imposing stone castles and heavy fortress walls.",
       "chapterId": "ch-craft",
       "order": 4,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-kingdom",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -4101,12 +4139,13 @@
       "description": "Craft regal crowns and timeless jewelry.",
       "chapterId": "ch-craft",
       "order": 5,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-kingdom",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -4200,12 +4239,13 @@
       "description": "Equip brave warriors with swords and heavy armor.",
       "chapterId": "ch-craft",
       "order": 6,
-      "difficulty": "medium",
+      "difficulty": "Hard",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-kingdom",
-          "expansion"
+          "expansion",
+          "hard"
         ]
       },
       "parMoves": 2,
@@ -4303,11 +4343,13 @@
       "description": "The calm silver radiance of our lunar companion.",
       "chapterId": "ch-cosmos",
       "order": 1,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -4377,11 +4419,13 @@
       "description": "Lights from above that brighten night and day.",
       "chapterId": "ch-cosmos",
       "order": 2,
-      "difficulty": "easy",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -4476,11 +4520,13 @@
       "description": "Suit up to venture across the void.",
       "chapterId": "ch-cosmos",
       "order": 3,
-      "difficulty": "medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "",
         "version": 1,
-        "tags": []
+        "tags": [
+          "easy"
+        ]
       },
       "initialWords": [
         {
@@ -4579,12 +4625,13 @@
       "description": "Weave cables and code into the modern web.",
       "chapterId": "ch-cosmos",
       "order": 4,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-tech",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -4674,12 +4721,13 @@
       "description": "Focus pure light into lasers and holographic projections.",
       "chapterId": "ch-cosmos",
       "order": 5,
-      "difficulty": "medium",
+      "difficulty": "Medium",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-tech",
-          "expansion"
+          "expansion",
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -4773,12 +4821,13 @@
       "description": "Assemble microchips and metals into advanced androids.",
       "chapterId": "ch-cosmos",
       "order": 6,
-      "difficulty": "medium",
+      "difficulty": "Hard",
       "metadata": {
         "author": "Word Discovery AI",
         "tags": [
           "ch-tech",
-          "expansion"
+          "expansion",
+          "hard"
         ]
       },
       "parMoves": 2,
@@ -5048,13 +5097,13 @@
       "description": "Seek shelter as a fierce sandstorm approaches.",
       "chapterId": "ch-ancient",
       "order": 3,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-ancient",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -5149,13 +5198,13 @@
       "description": "Enter the subterranean vault of the royal artisans.",
       "chapterId": "ch-ancient",
       "order": 4,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-ancient",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -5250,13 +5299,13 @@
       "description": "A silent monument buried in the dunes.",
       "chapterId": "ch-ancient",
       "order": 5,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-ancient",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -5456,13 +5505,13 @@
       "description": "A cut gemstone placed upon the ceremonial altar.",
       "chapterId": "ch-ancient",
       "order": 7,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-ancient",
-          "hard"
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -5851,13 +5900,13 @@
       "description": "Connect relational tables and network gateways.",
       "chapterId": "ch-cyber",
       "order": 3,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-cyber",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -5952,13 +6001,13 @@
       "description": "Erect a firewall while traversing cyberspace.",
       "chapterId": "ch-cyber",
       "order": 4,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-cyber",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -6053,13 +6102,13 @@
       "description": "High-density microchip powering mainframe computer nodes.",
       "chapterId": "ch-cyber",
       "order": 5,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-cyber",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -6259,13 +6308,13 @@
       "description": "Review blueprints and deploy functional websites.",
       "chapterId": "ch-cyber",
       "order": 7,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-cyber",
-          "hard"
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -6654,13 +6703,13 @@
       "description": "Combine pungent brimstone and mottled bloodstone.",
       "chapterId": "ch-alchemy",
       "order": 3,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-alchemy",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -6755,13 +6804,13 @@
       "description": "Botanical witchcraft brewed under the waning crescent.",
       "chapterId": "ch-alchemy",
       "order": 4,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-alchemy",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -6856,13 +6905,13 @@
       "description": "Read sacred spells inscribed on moonlit mineral.",
       "chapterId": "ch-alchemy",
       "order": 5,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-alchemy",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -7062,13 +7111,13 @@
       "description": "Hammering dense ironwood and fine silverware.",
       "chapterId": "ch-alchemy",
       "order": 7,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-alchemy",
-          "hard"
+          "medium"
         ]
       },
       "parMoves": 2,
@@ -7457,13 +7506,13 @@
       "description": "Whirling vortex winds triggering an oceanic surge.",
       "chapterId": "ch-elemental",
       "order": 3,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-elemental",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -7558,13 +7607,13 @@
       "description": "Lava rocks cooling adjacent to colossal icebergs.",
       "chapterId": "ch-elemental",
       "order": 4,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-elemental",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -7659,13 +7708,13 @@
       "description": "Bitter frostbite within a roaring firestorm.",
       "chapterId": "ch-elemental",
       "order": 5,
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-elemental",
-          "medium"
+          "easy"
         ]
       },
       "parMoves": 2,
@@ -7865,13 +7914,13 @@
       "description": "Destructive mudslides and rockfalls cascading down cliffs.",
       "chapterId": "ch-elemental",
       "order": 7,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "metadata": {
         "author": "System",
         "version": 1,
         "tags": [
           "ch-elemental",
-          "hard"
+          "medium"
         ]
       },
       "parMoves": 2,
